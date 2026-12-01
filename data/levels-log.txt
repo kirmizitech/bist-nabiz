@@ -14,7 +14,7 @@ OK   ANHYT     80.60  direnc 83.1,89.8,92.8  destek 79.12,75.3,72.2
 OK   ANSGR     20.14  direnc 21.87,22.4,23.04  destek 19.85,19.52  20 gunluk kanalin altina indi
 OK   ARCLK     62.60  direnc 71.8,94.5,97.7  destek -  MACD histogrami artiya dondu
 OK   ASELS    330.50  direnc 339.25,350.0,360.25  destek 325.25,315.06,283.0  
-OK   ASTOR    155.00  direnc 168.5,179.6,189.6  destek 149.0,144.8,139.15  hacim 20 gun ortalamasinin 2.9 kati
+OK   ASTOR    155.00  direnc 168.5,179.6,189.6  destek 149.0,144.8,139.15  
 OK   AYGAZ    246.60  direnc 251.75,257.5,275.25  destek 233.8,227.0,205.8  
 OK   BERA       9.38  direnc 10.84,13.3,14.24  destek 8.75  
 OK   BIMAS    370.75  direnc 385.25,397.0,406.12  destek 370.0,360.25,353.25  
@@ -74,7 +74,7 @@ OK   PGSUS    151.20  direnc 156.6,160.0,166.1  destek 147.5,140.5,136.0
 OK   RGYAS    153.90  direnc 156.13,165.4,168.8  destek 151.1,147.6,142.9  
 OK   RYSAS     23.84  direnc 24.35,26.16,26.68  destek 23.6,22.69,22.0  
 OK   SAHOL     75.20  direnc 79.35,80.65,84.62  destek 74.26,71.7  hacim 20 gun ortalamasinin 2.0 kati
-OK   SASA       1.45  direnc 1.71,2.42,2.62  destek 1.43  hacim 20 gun ortalamasinin 3.0 kati
+OK   SASA       1.45  direnc 1.71,2.42,2.62  destek 1.43  hacim 20 gun ortalamasinin 2.9 kati
 OK   SISE      31.48  direnc 34.56,35.52,36.72  destek -  
 OK   SNGYO      2.27  direnc 2.89,3.24,3.32  destek 2.09  
 OK   SOKM      36.50  direnc 36.54,38.13,39.12  destek 35.02,34.21,32.4  20 gunluk kanalin altina indi
@@ -100,6 +100,6 @@ OK   VAKBN     29.74  direnc 29.81,31.76,32.8  destek 29.28,28.44,26.73
 OK   VESTL     11.90  direnc 14.2,16.0,23.06  destek 10.54  
 OK   YKBNK     32.74  direnc 33.58,34.69,35.85  destek 32.37,31.27,30.61  
 OK   ZOREN      1.27  direnc 1.7,2.67,2.78  destek 1.05  
-arsiv: 19 yeni sinyal satiri, 101 yeni fiyat satiri
+arsiv: 0 yeni sinyal satiri, 0 yeni fiyat satiri
 
-kapanis 2026-11-30 | 101 hisse | 19 ham sinyal | 19 teyitli | 0 basarisiz
+kapanis 2026-11-30 | 101 hisse | 18 ham sinyal | 18 teyitli | 0 basarisiz
