@@ -3,15 +3,15 @@ FENER: bolunme duzeltmesi uygulandi
 TUKAS: bolunme duzeltmesi uygulandi
 veri alinan: 101 / 101
 haftalik seri yazilan: 101
-endeks yazildi: 500 bar, 101 hisse icin goreli guc
-endeksten en guclu 5: CWENE +42.8, PGSUS +30.6, THYAO +28.5, KCAER +20.0, TOASO +18.6
-endeksten en zayif 5: SOKM -30.8, DOAS -27.9, AKFYE -19.1, ULKER -18.1, TURSG -17.4
-taban oranlari: 67 hucre, genel 10 gun ortanca -0.29, pozitif pay 48%
-  rsi30-45|ikisinin-altinda|normal|hacim<1: n=2475, 10g ortanca -0.28%, pozitif 48%
-  rsi55-70|ikisinin-ustunde|normal|hacim<1: n=1991, 10g ortanca -1.21%, pozitif 43%
-  rsi55-70|ikisinin-ustunde|normal|hacim1-2: n=1533, 10g ortanca +0.29%, pozitif 51%
+endeks yazildi: 502 bar, 101 hisse icin goreli guc
+endeksten en guclu 5: CWENE +35.4, THYAO +19.8, PGSUS +18.6, ALARK +15.4, BINHO +14.8
+endeksten en zayif 5: SOKM -29.5, TURSG -19.4, ULKER -18.1, RYSAS -16.3, HEKTS -12.4
+taban oranlari: 67 hucre, genel 10 gun ortanca -0.27, pozitif pay 48%
+  rsi30-45|ikisinin-altinda|normal|hacim<1: n=2488, 10g ortanca -0.26%, pozitif 48%
+  rsi55-70|ikisinin-ustunde|normal|hacim<1: n=1992, 10g ortanca -1.21%, pozitif 43%
+  rsi55-70|ikisinin-ustunde|normal|hacim1-2: n=1534, 10g ortanca +0.30%, pozitif 51%
   rsi45-55|ikisinin-ustunde|normal|hacim<1: n=1394, 10g ortanca -0.50%, pozitif 47%
   rsi30-45|karisik|normal|hacim<1: n=1126, 10g ortanca +0.19%, pozitif 51%
-desenler: 101 hisse, havuz 44365 hisse-gun, 37.1 sn
-  bugunku desen dagilimi: zayif dusus 53, dusen trend kanali 31, zayif yukselis 6, dipten donus 6, tepeden donus 2, yatay sikisma 2, yatay 1
-  simulasyon (20 gun): yon isabeti %56, bant kapsama %38, brier 0.259 (taban 0.249), IC 0.025
+desenler: 101 hisse, havuz 44567 hisse-gun, 38.1 sn
+  bugunku desen dagilimi: dusen trend kanali 51, zayif dusus 34, zayif yukselis 5, dipten donus 5, tepeden donus 4, yatay sikisma 2
+  simulasyon (20 gun): yon isabeti %57, bant kapsama %38, brier 0.256 (taban 0.249), IC 0.002
