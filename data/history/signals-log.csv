@@ -488,3 +488,16 @@ date,ticker,kind,volRatio,confirmed,marketWide,price
 2026-12-01,SASA,hacim sicramasi,3.44,1,0,1.47
 2026-12-01,TTRAK,hacim sicramasi,2.86,1,0,315.0
 2026-12-01,TTRAK,RSI 30'un uzerine cikti,2.86,1,0,315.0
+2026-12-02,AHGAZ,SMA50 yukari kesisim,0.48,1,0,45.82
+2026-12-02,AHGAZ,MACD histogrami artiya dondu,0.48,1,0,45.82
+2026-12-02,AKBNK,RSI 30'un uzerine cikti,0.79,1,0,60.4
+2026-12-02,AKSA,MACD histogrami eksiye dondu,0.69,1,0,10.61
+2026-12-02,ALTNY,hacim sicramasi,2.71,1,0,10.47
+2026-12-02,ENTRA,SMA200 asagi kesisim,0.37,1,0,4.56
+2026-12-02,EUREN,MACD histogrami artiya dondu,0.4,1,0,2.25
+2026-12-02,RGYAS,MACD histogrami artiya dondu,0.65,1,0,154.5
+2026-12-02,SASA,hacim sicramasi,3.51,1,0,1.43
+2026-12-02,SISE,MACD histogrami artiya dondu,0.42,1,0,32.08
+2026-12-02,TABGD,MACD histogrami artiya dondu,0.45,1,0,176.0
+2026-12-02,TCKRC,SMA50 asagi kesisim,0.47,1,0,115.5
+2026-12-02,TOASO,SMA50 asagi kesisim,0.41,1,0,246.7
