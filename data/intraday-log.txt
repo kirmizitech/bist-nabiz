@@ -1,4 +1,2 @@
-seans ici veri alinan: 101 / 101
-intraday.json yazildi: 2026-11-30 22:56, ortanca gun -1.14%, kapsam 101
-en cok artan: BINHO +9.86%, EREGL +6.73%, AHGAZ +2.42%, OTKAR +1.64%, AKSEN +1.57%
-en cok dusen: SOKM -6.98%, AKSA -6.92%, TTRAK -6.29%, ULKER -5.57%, HEKTS -4.49%
+seans ici veri alinan: 0 / 101
+bugun icin yeterli bar yok (tatil ya da seans baslamadi); dosya yazilmadi
