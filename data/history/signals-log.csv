@@ -502,3 +502,6 @@ date,ticker,kind,volRatio,confirmed,marketWide,price
 2026-12-02,TCKRC,SMA50 asagi kesisim,0.47,1,0,115.5
 2026-12-02,TOASO,SMA50 asagi kesisim,0.41,1,0,246.7
 2026-12-02,RYSAS,20 gunluk kanalin altina indi,0.59,1,0,23.28
+2026-12-02,EKGYO,20 gunluk kanalin altina indi,1.06,1,0,15.78
+2026-12-02,GRSEL,20 gunluk kanalin altina indi,1.5,1,0,231.0
+2026-12-02,SASA,20 gunluk kanalin altina indi,5.9,1,0,1.38
