@@ -9,7 +9,7 @@ OK   AKSA      10.54  direnc 10.78,11.0,11.27  destek 10.52,10.33,10.06  MACD hi
 OK   AKSEN     61.85  direnc 64.1,73.45,75.65  destek 61.15,58.7,57.65  
 OK   ALARK    109.20  direnc 110.97,116.65,119.9  destek 104.8,103.1,101.5  
 OK   ALBRK      7.60  direnc 7.68,8.45,8.74  destek 7.47,6.66,6.51  
-OK   ALTNY     10.48  direnc 11.85,13.82,15.68  destek 9.59  hacim 20 gun ortalamasinin 3.4 kati
+OK   ALTNY     10.48  direnc 11.85,13.82,15.68  destek 9.59  hacim 20 gun ortalamasinin 4.2 kati
 OK   ANHYT     82.55  direnc 83.1,89.8,92.8  destek 81.4,79.12,75.3  
 OK   ANSGR     20.90  direnc 21.87,22.4,23.04  destek 20.82,20.28,19.85  
 OK   ARCLK     62.55  direnc 71.8,94.5,97.7  destek 60.0  
@@ -74,7 +74,7 @@ OK   PGSUS    150.20  direnc 156.6,160.0,166.1  destek 147.5,140.5,136.0
 OK   RGYAS    155.60  direnc 156.13,165.4,168.8  destek 151.1,148.0,142.9  MACD histogrami artiya dondu
 OK   RYSAS     23.00  direnc 23.04,24.35,26.01  destek 22.69,22.0,20.84  20 gunluk kanalin altina indi
 OK   SAHOL     78.45  direnc 79.35,80.65,84.62  destek 77.2,75.8,74.26  
-OK   SASA       1.38  direnc 1.71,2.42,2.62  destek -  20 gunluk kanalin altina indi; hacim 20 gun ortalamasinin 6.5 kati
+OK   SASA       1.38  direnc 1.71,2.42,2.62  destek -  20 gunluk kanalin altina indi; hacim 20 gun ortalamasinin 6.3 kati
 OK   SISE      32.00  direnc 34.56,35.52,36.72  destek 31.78,30.16  
 OK   SNGYO      2.23  direnc 2.89,3.24,3.32  destek 2.09  
 OK   SOKM      36.66  direnc 38.13,39.12,40.13  destek 35.02,34.21,32.4  
@@ -100,6 +100,6 @@ OK   VAKBN     30.64  direnc 31.76,32.8,33.67  destek 30.44,29.92,29.28
 OK   VESTL     12.25  direnc 14.2,16.0,23.06  destek 10.54  
 OK   YKBNK     32.94  direnc 33.58,34.69,35.85  destek 32.37,31.27,30.61  
 OK   ZOREN      1.27  direnc 1.7,2.67,2.78  destek 1.05  
-arsiv: 2 yeni sinyal satiri, 0 yeni fiyat satiri
+arsiv: 0 yeni sinyal satiri, 0 yeni fiyat satiri
 
 kapanis 2026-12-02 | 101 hisse | 13 ham sinyal | 13 teyitli | 0 basarisiz
