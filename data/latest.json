@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T17:30:18+00:00",
+ "generatedAt": "2026-12-03T18:55:20+00:00",
  "asof": "2026-12-03",
  "asofSpread": null,
  "universe": "BIST 100 + 1 ek isim",
@@ -674,7 +674,7 @@
   {
    "price": 46.3,
    "asof": "2026-12-03",
-   "volume": 1523568,
+   "volume": 1523572,
    "change1d": -0.52,
    "change5d": 3.07,
    "change1m": -3.7,
@@ -718,7 +718,7 @@
   {
    "price": 4235.0,
    "asof": "2026-12-03",
-   "volume": 14734,
+   "volume": 14735,
    "change1d": -3.2,
    "change5d": -0.47,
    "change1m": -2.19,
@@ -740,7 +740,7 @@
   {
    "price": 81.25,
    "asof": "2026-12-03",
-   "volume": 1224014,
+   "volume": 1222704,
    "change1d": -4.41,
    "change5d": -3.96,
    "change1m": -3.04,
@@ -762,7 +762,7 @@
   {
    "price": 15.41,
    "asof": "2026-12-03",
-   "volume": 92312025,
+   "volume": 92312641,
    "change1d": -2.84,
    "change5d": -7.5,
    "change1m": -11.89,
@@ -1029,7 +1029,7 @@
   {
    "price": 218.6,
    "asof": "2026-12-03",
-   "volume": 229087,
+   "volume": 228908,
    "change1d": -5.74,
    "change5d": -6.06,
    "change1m": -21.15,
@@ -1208,7 +1208,7 @@
   {
    "price": 6.81,
    "asof": "2026-12-03",
-   "volume": 4636216,
+   "volume": 4637183,
    "change1d": -2.44,
    "change5d": -2.99,
    "change1m": -8.34,
@@ -1409,7 +1409,7 @@
   {
    "price": 424.0,
    "asof": "2026-12-03",
-   "volume": 316120,
+   "volume": 316113,
    "change1d": 0.06,
    "change5d": 0.53,
    "change1m": 4.95,
@@ -2157,7 +2157,7 @@
   {
    "price": 30.32,
    "asof": "2026-12-03",
-   "volume": 23692568,
+   "volume": 23693047,
    "change1d": -1.04,
    "change5d": -3.99,
    "change1m": -3.75,
@@ -2179,7 +2179,7 @@
   {
    "price": 12.4,
    "asof": "2026-12-03",
-   "volume": 4378040,
+   "volume": 4369107,
    "change1d": 1.22,
    "change5d": -0.8,
    "change1m": -8.08,
