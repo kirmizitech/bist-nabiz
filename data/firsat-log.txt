@@ -1,15 +1,15 @@
-firsat: 2026-12-02, 0 aday, defterde 0 kayit (0 izleniyor)
+firsat: 2026-12-03, 0 aday, defterde 0 kayit (0 izleniyor)
   [ ] trend_geri     n6102 ort0.20 poz46 t1.75 0.26/0.14 | rejim: {'yukselis': (4724, 0.26, 45), 'dusus': (1378, -0.0, 49)}
-  [ ] kisa_ort       n3299 ort0.16 poz46 t0.71 0.08/0.24 | rejim: {'yukselis': (2052, -0.03, 44), 'dusus': (1247, 0.47, 48)}
+  [ ] kisa_ort       n3300 ort0.16 poz46 t0.69 0.07/0.24 | rejim: {'yukselis': (2052, -0.03, 44), 'dusus': (1248, 0.46, 48)}
   [ ] kisa_ort_50    n1977 ort0.03 poz46 t1.25 -0.16/0.21 | rejim: {'yukselis': (1485, 0.06, 45), 'dusus': (492, -0.06, 48)}
-  [ ] kirilim        n4026 ort-0.52 poz43 t-1.52 -0.87/-0.17 | rejim: {'yukselis': (3525, -0.0, 44), 'dusus': (501, -4.17, 36)}
-  [ ] altin          n1158 ort-0.15 poz44 t-0.67 0.04/-0.33 | rejim: {'yukselis': (868, 0.06, 43), 'dusus': (290, -0.75, 46)}
-  [ ] rsi30          n3232 ort0.11 poz45 t-0.16 0.29/-0.07 | rejim: {'yukselis': (1342, 0.01, 44), 'dusus': (1890, 0.18, 46)}
-  [ ] hacimli        n2908 ort-0.88 poz40 t-2.73 -1.21/-0.56 | rejim: {'yukselis': (2221, -0.35, 41), 'dusus': (687, -2.62, 37)}
-  [ ] trend_dizilim  n38655 ort0.07 poz45 t0.34 0.02/0.13 | rejim: {'yukselis': (33986, 0.2, 45), 'dusus': (4669, -0.83, 46)}
+  [ ] kirilim        n4028 ort-0.51 poz43 t-1.48 -0.87/-0.16 | rejim: {'yukselis': (3525, -0.0, 44), 'dusus': (503, -4.11, 36)}
+  [ ] altin          n1159 ort-0.14 poz44 t-0.64 0.04/-0.32 | rejim: {'yukselis': (868, 0.06, 43), 'dusus': (291, -0.72, 46)}
+  [ ] rsi30          n3234 ort0.11 poz45 t-0.18 0.29/-0.07 | rejim: {'yukselis': (1342, 0.01, 44), 'dusus': (1892, 0.17, 46)}
+  [ ] hacimli        n2912 ort-0.87 poz40 t-2.71 -1.21/-0.54 | rejim: {'yukselis': (2221, -0.35, 41), 'dusus': (691, -2.57, 37)}
+  [ ] trend_dizilim  n38657 ort0.07 poz45 t0.36 0.02/0.13 | rejim: {'yukselis': (33986, 0.2, 45), 'dusus': (4671, -0.82, 46)}
 karne: {"n10": 0, "n20": 0}
 rejim karnesi: {"yukselis": {"n10": 0, "n20": 0}, "dusus": {"n10": 0, "n20": 0}} | bugun rejim: dusus | uzun veri: True
-piyasa: {'rejim': 'dusus', 'ewSon20': -5.22, 'ust50Pay': 16, 'ewUst20': False, 'ewUst50': False}
+piyasa: {'rejim': 'dusus', 'ewSon20': -6.9, 'ust50Pay': 12, 'ewUst20': False, 'ewUst50': False}
 gecerli: []
   secenek bekle []
 otoTakip: []
