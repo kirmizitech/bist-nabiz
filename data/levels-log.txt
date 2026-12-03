@@ -100,6 +100,6 @@ OK   VAKBN     30.32  direnc 31.76,32.8,33.67  destek 29.92,29.28,28.44
 OK   VESTL     12.40  direnc 14.2,16.0,23.06  destek 10.54  
 OK   YKBNK     32.72  direnc 33.58,34.69,35.85  destek 32.37,31.27,30.61  
 OK   ZOREN      1.24  direnc 1.7,2.67,2.78  destek 1.05  20 gunluk kanalin altina indi
-arsiv: 26 yeni sinyal satiri, 101 yeni fiyat satiri
+arsiv: 0 yeni sinyal satiri, 0 yeni fiyat satiri
 
 kapanis 2026-12-03 | 101 hisse | 26 ham sinyal | 26 teyitli | 0 basarisiz
