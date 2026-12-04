@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T22:44:32+00:00",
+ "generatedAt": "2026-12-04T23:58:48+00:00",
  "asof": "2026-12-04",
  "asofSpread": null,
  "universe": "BIST 100 + 1 ek isim",
@@ -52,7 +52,7 @@
   {
    "price": 46.82,
    "asof": "2026-12-04",
-   "volume": 2899841,
+   "volume": 2899859,
    "change1d": 1.25,
    "change5d": 10.9,
    "change1m": 1.78,
@@ -74,7 +74,7 @@
   {
    "price": 57.95,
    "asof": "2026-12-04",
-   "volume": 110940459,
+   "volume": 110938059,
    "change1d": -2.11,
    "change5d": -3.34,
    "change1m": -13.76,
@@ -118,7 +118,7 @@
   {
    "price": 2.66,
    "asof": "2026-12-04",
-   "volume": 11440525,
+   "volume": 11436894,
    "change1d": -2.92,
    "change5d": -1.12,
    "change1m": -10.74,
@@ -184,7 +184,7 @@
   {
    "price": 109.4,
    "asof": "2026-12-04",
-   "volume": 2655061,
+   "volume": 2654392,
    "change1d": 1.48,
    "change5d": 3.99,
    "change1m": 8.0,
@@ -206,7 +206,7 @@
   {
    "price": 7.09,
    "asof": "2026-12-04",
-   "volume": 17265089,
+   "volume": 17265093,
    "change1d": -3.67,
    "change5d": -9.68,
    "change1m": -14.48,
@@ -228,7 +228,7 @@
   {
    "price": 10.63,
    "asof": "2026-12-04",
-   "volume": 13863489,
+   "volume": 13847225,
    "change1d": 3.0,
    "change5d": 4.11,
    "change1m": -0.65,
@@ -250,7 +250,7 @@
   {
    "price": 82.15,
    "asof": "2026-12-04",
-   "volume": 777853,
+   "volume": 777714,
    "change1d": 0.18,
    "change5d": 1.55,
    "change1m": -12.33,
@@ -316,7 +316,7 @@
   {
    "price": 335.75,
    "asof": "2026-12-04",
-   "volume": 19485678,
+   "volume": 19485658,
    "change1d": 1.97,
    "change5d": 1.13,
    "change1m": 2.05,
@@ -338,7 +338,7 @@
   {
    "price": 161.9,
    "asof": "2026-12-04",
-   "volume": 28172131,
+   "volume": 28169634,
    "change1d": 1.44,
    "change5d": 0.62,
    "change1m": 8.44,
@@ -404,7 +404,7 @@
   {
    "price": 373.0,
    "asof": "2026-12-04",
-   "volume": 8248571,
+   "volume": 8247852,
    "change1d": 1.98,
    "change5d": 0.61,
    "change1m": 1.02,
@@ -426,7 +426,7 @@
   {
    "price": 3.07,
    "asof": "2026-12-04",
-   "volume": 33722932,
+   "volume": 33850440,
    "change1d": -9.97,
    "change5d": -15.89,
    "change1m": -20.88,
@@ -448,7 +448,7 @@
   {
    "price": 667.0,
    "asof": "2026-12-04",
-   "volume": 728188,
+   "volume": 727201,
    "change1d": -0.07,
    "change5d": -0.22,
    "change1m": 2.77,
@@ -470,7 +470,7 @@
   {
    "price": 1134.0,
    "asof": "2026-12-04",
-   "volume": 25047,
+   "volume": 25065,
    "change1d": -0.35,
    "change5d": 0.0,
    "change1m": -11.48,
@@ -514,7 +514,7 @@
   {
    "price": 0.85,
    "asof": "2026-12-04",
-   "volume": 52064594,
+   "volume": 52233205,
    "change1d": -2.3,
    "change5d": -5.56,
    "change1m": -13.27,
@@ -561,7 +561,7 @@
   {
    "price": 38.52,
    "asof": "2026-12-04",
-   "volume": 2816668,
+   "volume": 2816688,
    "change1d": 0.57,
    "change5d": -1.28,
    "change1m": -9.36,
@@ -605,7 +605,7 @@
   {
    "price": 18.64,
    "asof": "2026-12-04",
-   "volume": 16198886,
+   "volume": 16199470,
    "change1d": -2.2,
    "change5d": -2.15,
    "change1m": 7.75,
@@ -627,7 +627,7 @@
   {
    "price": 110.8,
    "asof": "2026-12-04",
-   "volume": 942895,
+   "volume": 943601,
    "change1d": -0.36,
    "change5d": -2.81,
    "change1m": -15.42,
@@ -652,7 +652,7 @@
   {
    "price": 15.07,
    "asof": "2026-12-04",
-   "volume": 6222911,
+   "volume": 6224560,
    "change1d": -0.92,
    "change5d": 0.8,
    "change1m": -14.18,
@@ -674,7 +674,7 @@
   {
    "price": 46.02,
    "asof": "2026-12-04",
-   "volume": 1492868,
+   "volume": 1486324,
    "change1d": -0.6,
    "change5d": 0.74,
    "change1m": -4.92,
@@ -740,7 +740,7 @@
   {
    "price": 81.4,
    "asof": "2026-12-04",
-   "volume": 908654,
+   "volume": 908993,
    "change1d": 0.18,
    "change5d": -5.57,
    "change1m": -3.1,
@@ -762,7 +762,7 @@
   {
    "price": 15.35,
    "asof": "2026-12-04",
-   "volume": 76957570,
+   "volume": 76924745,
    "change1d": -0.39,
    "change5d": -7.03,
    "change1m": -12.03,
@@ -784,7 +784,7 @@
   {
    "price": 15.18,
    "asof": "2026-12-04",
-   "volume": 18146308,
+   "volume": 18179283,
    "change1d": 0.86,
    "change5d": 5.71,
    "change1m": 10.0,
@@ -828,7 +828,7 @@
   {
    "price": 80.45,
    "asof": "2026-12-04",
-   "volume": 5626047,
+   "volume": 5633478,
    "change1d": 0.56,
    "change5d": 3.14,
    "change1m": -0.8,
@@ -850,7 +850,7 @@
   {
    "price": 4.54,
    "asof": "2026-12-04",
-   "volume": 5756854,
+   "volume": 5756760,
    "change1d": -1.09,
    "change5d": -1.3,
    "change1m": -1.52,
@@ -875,7 +875,7 @@
   {
    "price": 30.24,
    "asof": "2026-12-04",
-   "volume": 75081503,
+   "volume": 75086868,
    "change1d": 0.27,
    "change5d": -1.18,
    "change1m": -1.82,
@@ -897,7 +897,7 @@
   {
    "price": 2.19,
    "asof": "2026-12-04",
-   "volume": 7098347,
+   "volume": 7110482,
    "change1d": -0.9,
    "change5d": -1.35,
    "change1m": -8.37,
@@ -941,7 +941,7 @@
   {
    "price": 66.8,
    "asof": "2026-12-04",
-   "volume": 10078171,
+   "volume": 10068171,
    "change1d": 0.68,
    "change5d": -2.12,
    "change1m": -1.55,
@@ -963,7 +963,7 @@
   {
    "price": 139.5,
    "asof": "2026-12-04",
-   "volume": 19125039,
+   "volume": 19115537,
    "change1d": -0.36,
    "change5d": 1.01,
    "change1m": -1.76,
@@ -985,7 +985,7 @@
   {
    "price": 112.4,
    "asof": "2026-12-04",
-   "volume": 1980498,
+   "volume": 1981171,
    "change1d": -1.4,
    "change5d": -2.68,
    "change1m": -3.77,
@@ -1073,7 +1073,7 @@
   {
    "price": 17.46,
    "asof": "2026-12-04",
-   "volume": 548183,
+   "volume": 548419,
    "change1d": 0.06,
    "change5d": -0.23,
    "change1m": -2.57,
@@ -1095,7 +1095,7 @@
   {
    "price": 37.34,
    "asof": "2026-12-04",
-   "volume": 11634033,
+   "volume": 11644033,
    "change1d": 0.16,
    "change5d": -0.8,
    "change1m": -6.88,
@@ -1161,7 +1161,7 @@
   {
    "price": 48.2,
    "asof": "2026-12-04",
-   "volume": 954223,
+   "volume": 953622,
    "change1d": 2.25,
    "change5d": 2.55,
    "change1m": -5.68,
@@ -1183,7 +1183,7 @@
   {
    "price": 24.68,
    "asof": "2026-12-04",
-   "volume": 2268065,
+   "volume": 2267850,
    "change1d": 0.82,
    "change5d": -2.14,
    "change1m": -7.43,
@@ -1230,7 +1230,7 @@
   {
    "price": 1.14,
    "asof": "2026-12-04",
-   "volume": 69477480,
+   "volume": 69550983,
    "change1d": -0.87,
    "change5d": -7.32,
    "change1m": -4.2,
@@ -1277,7 +1277,7 @@
   {
    "price": 188.5,
    "asof": "2026-12-04",
-   "volume": 12888039,
+   "volume": 12890652,
    "change1d": 0.8,
    "change5d": -0.48,
    "change1m": -6.82,
@@ -1299,7 +1299,7 @@
   {
    "price": 2.25,
    "asof": "2026-12-04",
-   "volume": 13761385,
+   "volume": 13755441,
    "change1d": -0.44,
    "change5d": 0.9,
    "change1m": -11.07,
@@ -1321,7 +1321,7 @@
   {
    "price": 35.84,
    "asof": "2026-12-04",
-   "volume": 15505436,
+   "volume": 15459738,
    "change1d": 0.22,
    "change5d": -1.48,
    "change1m": -2.4,
@@ -1343,7 +1343,7 @@
   {
    "price": 19.89,
    "asof": "2026-12-04",
-   "volume": 1611810,
+   "volume": 1611845,
    "change1d": -1.53,
    "change5d": -1.53,
    "change1m": -9.01,
@@ -1365,7 +1365,7 @@
   {
    "price": 30.58,
    "asof": "2026-12-04",
-   "volume": 9780330,
+   "volume": 9784521,
    "change1d": 0.92,
    "change5d": -3.53,
    "change1m": -14.72,
@@ -1387,7 +1387,7 @@
   {
    "price": 403.0,
    "asof": "2026-12-04",
-   "volume": 1995890,
+   "volume": 1995941,
    "change1d": -0.37,
    "change5d": -1.77,
    "change1m": -10.94,
@@ -1453,7 +1453,7 @@
   {
    "price": 3.72,
    "asof": "2026-12-04",
-   "volume": 24938126,
+   "volume": 25012761,
    "change1d": -3.38,
    "change5d": -8.6,
    "change1m": -21.19,
@@ -1475,7 +1475,7 @@
   {
    "price": 301.75,
    "asof": "2026-12-04",
-   "volume": 128162,
+   "volume": 128184,
    "change1d": 0.92,
    "change5d": -0.74,
    "change1m": -1.71,
@@ -1497,7 +1497,7 @@
   {
    "price": 17.84,
    "asof": "2026-12-04",
-   "volume": 12873010,
+   "volume": 12870964,
    "change1d": -0.83,
    "change5d": -4.24,
    "change1m": -8.32,
@@ -1519,7 +1519,7 @@
   {
    "price": 0.7,
    "asof": "2026-12-04",
-   "volume": 44002866,
+   "volume": 44000268,
    "change1d": -2.78,
    "change5d": -5.41,
    "change1m": -9.09,
@@ -1541,7 +1541,7 @@
   {
    "price": 45.46,
    "asof": "2026-12-04",
-   "volume": 58946,
+   "volume": 58917,
    "change1d": 0.58,
    "change5d": -1.3,
    "change1m": -9.98,
@@ -1563,7 +1563,7 @@
   {
    "price": 14.78,
    "asof": "2026-12-04",
-   "volume": 30725277,
+   "volume": 30724469,
    "change1d": -0.14,
    "change5d": -4.71,
    "change1m": -12.44,
@@ -1607,7 +1607,7 @@
   {
    "price": 151.8,
    "asof": "2026-12-04",
-   "volume": 443529,
+   "volume": 443491,
    "change1d": -0.13,
    "change5d": -2.06,
    "change1m": -12.05,
@@ -1629,7 +1629,7 @@
   {
    "price": 22.24,
    "asof": "2026-12-04",
-   "volume": 4096096,
+   "volume": 4095134,
    "change1d": 1.55,
    "change5d": -8.25,
    "change1m": -16.64,
@@ -1651,7 +1651,7 @@
   {
    "price": 76.4,
    "asof": "2026-12-04",
-   "volume": 22955575,
+   "volume": 22953361,
    "change1d": -1.16,
    "change5d": 1.06,
    "change1m": -10.22,
@@ -1695,7 +1695,7 @@
   {
    "price": 31.24,
    "asof": "2026-12-04",
-   "volume": 19084066,
+   "volume": 19094744,
    "change1d": -0.57,
    "change5d": -2.07,
    "change1m": -11.8,
@@ -1717,7 +1717,7 @@
   {
    "price": 2.15,
    "asof": "2026-12-04",
-   "volume": 16228111,
+   "volume": 16288111,
    "change1d": 0.0,
    "change5d": -7.73,
    "change1m": -10.42,
@@ -1739,7 +1739,7 @@
   {
    "price": 36.2,
    "asof": "2026-12-04",
-   "volume": 5066384,
+   "volume": 5072023,
    "change1d": -1.52,
    "change5d": -7.75,
    "change1m": -32.65,
@@ -1761,7 +1761,7 @@
   {
    "price": 173.9,
    "asof": "2026-12-04",
-   "volume": 347855,
+   "volume": 346977,
    "change1d": 2.29,
    "change5d": -1.25,
    "change1m": -11.09,
@@ -1783,7 +1783,7 @@
   {
    "price": 288.5,
    "asof": "2026-12-04",
-   "volume": 2683791,
+   "volume": 2683305,
    "change1d": -1.54,
    "change5d": 0.26,
    "change1m": -0.86,
@@ -1849,7 +1849,7 @@
   {
    "price": 317.25,
    "asof": "2026-12-04",
-   "volume": 16116499,
+   "volume": 16114099,
    "change1d": -0.55,
    "change5d": 1.04,
    "change1m": 6.82,
@@ -1937,7 +1937,7 @@
   {
    "price": 73.55,
    "asof": "2026-12-04",
-   "volume": 994300,
+   "volume": 994691,
    "change1d": 2.22,
    "change5d": 4.47,
    "change1m": -0.88,
@@ -1981,7 +1981,7 @@
   {
    "price": 107.0,
    "asof": "2026-12-04",
-   "volume": 5245007,
+   "volume": 5247026,
    "change1d": 1.04,
    "change5d": 5.52,
    "change1m": -1.92,
@@ -2003,7 +2003,7 @@
   {
    "price": 8.94,
    "asof": "2026-12-04",
-   "volume": 11100581,
+   "volume": 11100941,
    "change1d": -2.3,
    "change5d": -4.99,
    "change1m": -12.7,
@@ -2025,7 +2025,7 @@
   {
    "price": 44.2,
    "asof": "2026-12-04",
-   "volume": 16383938,
+   "volume": 16383542,
    "change1d": -1.47,
    "change5d": -3.66,
    "change1m": -10.31,
@@ -2047,7 +2047,7 @@
   {
    "price": 312.0,
    "asof": "2026-12-04",
-   "volume": 98537,
+   "volume": 98607,
    "change1d": 3.4,
    "change5d": -1.89,
    "change1m": -15.62,
@@ -2069,7 +2069,7 @@
   {
    "price": 1.88,
    "asof": "2026-12-04",
-   "volume": 56073205,
+   "volume": 56088605,
    "change1d": 1.08,
    "change5d": 5.03,
    "change1m": 3.87,
@@ -2135,7 +2135,7 @@
   {
    "price": 62.0,
    "asof": "2026-12-04",
-   "volume": 2236017,
+   "volume": 2236968,
    "change1d": -1.12,
    "change5d": -4.1,
    "change1m": -22.01,
@@ -2179,7 +2179,7 @@
   {
    "price": 12.05,
    "asof": "2026-12-04",
-   "volume": 14100575,
+   "volume": 14097344,
    "change1d": -2.82,
    "change5d": -3.21,
    "change1m": -9.06,
@@ -2223,7 +2223,7 @@
   {
    "price": 1.21,
    "asof": "2026-12-04",
-   "volume": 32135116,
+   "volume": 32135636,
    "change1d": -2.42,
    "change5d": -8.33,
    "change1m": -14.79,
