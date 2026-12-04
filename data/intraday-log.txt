@@ -1,2 +1,4 @@
-seans ici veri alinan: 0 / 101
-bugun icin yeterli bar yok (tatil ya da seans baslamadi); dosya yazilmadi
+seans ici veri alinan: 101 / 101
+intraday.json yazildi: 2026-12-04 18:39, ortanca gun -0.35%, kapsam 101
+en cok artan: TCKRC +4.56%, TTRAK +3.40%, AKSEN +3.07%, ALTNY +3.00%, TOASO +2.98%
+en cok dusen: BINHO -9.97%, ALBRK -3.67%, ODAS -3.38%, YKBNK -3.30%, BTCIM -3.05%
