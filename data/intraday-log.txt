@@ -1,4 +1,2 @@
-seans ici veri alinan: 101 / 101
-intraday.json yazildi: 2026-12-03 11:40, ortanca gun 0.43%, kapsam 101
-en cok artan: BINHO +5.03%, BTCIM +4.37%, ASTOR +3.63%, TUKAS +2.15%, VESTL +1.71%
-en cok dusen: DOAS -1.56%, TOASO -1.53%, AYGAZ -1.33%, EGGUB -1.18%, FROTO -1.09%
+seans ici veri alinan: 0 / 101
+bugun icin yeterli bar yok (tatil ya da seans baslamadi); dosya yazilmadi
