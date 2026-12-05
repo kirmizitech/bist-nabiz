@@ -8,7 +8,7 @@ OK   AKFYE      2.66  direnc 2.78,2.83,2.94  destek 2.63,2.54,2.36
 OK   AKSA      10.20  direnc 10.36,10.78,11.0  destek 10.06,9.74,9.28  
 OK   AKSEN     62.20  direnc 64.1,73.45,75.65  destek 61.15,58.7,57.73  
 OK   ALARK    109.40  direnc 110.97,116.65,119.9  destek 104.8,103.1,101.5  
-OK   ALBRK      7.09  direnc 7.46,7.68,8.45  destek 6.66,6.51,6.4  20 gunluk kanalin altina indi
+OK   ALBRK      7.09  direnc 7.46,7.68,8.45  destek 6.66,6.51,6.4  20 gunluk kanalin altina indi; hacim 20 gun ortalamasinin 2.0 kati
 OK   ALTNY     10.63  direnc 11.85,13.82,15.68  destek 9.59  
 OK   ANHYT     82.15  direnc 83.1,89.8,92.8  destek 81.4,79.5,75.3  
 OK   ANSGR     20.38  direnc 21.87,22.4,23.04  destek 20.28,19.85,19.52  
@@ -100,6 +100,6 @@ OK   VAKBN     29.90  direnc 31.76,32.8,33.67  destek 29.27,28.44,26.73
 OK   VESTL     12.05  direnc 14.2,16.0,23.06  destek 11.79,10.54  
 OK   YKBNK     31.64  direnc 32.45,33.58,34.69  destek 31.27,30.61,29.34  
 OK   ZOREN      1.21  direnc 1.7,2.67,2.78  destek 1.05  20 gunluk kanalin altina indi; MACD histogrami eksiye dondu
-arsiv: 0 yeni sinyal satiri, 0 yeni fiyat satiri
+arsiv: 1 yeni sinyal satiri, 0 yeni fiyat satiri
 
-kapanis 2026-12-04 | 101 hisse | 25 ham sinyal | 25 teyitli | 0 basarisiz
+kapanis 2026-12-04 | 101 hisse | 26 ham sinyal | 26 teyitli | 0 basarisiz
