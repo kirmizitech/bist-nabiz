@@ -106,4 +106,4 @@ Tamam: 101 hisse, 0 hata, as-of 2026-12-04 | RSI hazir 101, MACD hazir 101
 Kisa: AHGAZ, CCOLA, ENERY, TRENJ, ALTNY
 Orta: ENERY, CWENE, ALARK, CCOLA, AHGAZ
 Uzun: TKFEN, AHGAZ, TUPRS, ENERY, CCOLA
-Pano yazildi: docs/index.html (47916 bayt)
+Pano yazildi: docs/index.html (47407 bayt)
