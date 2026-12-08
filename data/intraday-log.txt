@@ -1,4 +1,4 @@
 seans ici veri alinan: 101 / 101
-intraday.json yazildi: 2026-12-07 23:29, ortanca gun -2.76%, kapsam 101
-en cok artan: BTCIM +3.77%, KATMR +1.75%, RYSAS +1.08%, BINHO +0.98%, CCOLA +0.43%
-en cok dusen: CWENE -7.94%, OYAKC -7.34%, TTKOM -6.06%, ALTNY -5.74%, TCKRC -5.51%
+intraday.json yazildi: 2026-12-08 22:17, ortanca gun -0.22%, kapsam 101
+en cok artan: TURSG +4.62%, MPARK +2.92%, AKSA +2.32%, GLRMK +2.15%, CIMSA +1.90%
+en cok dusen: ALARK -5.10%, ENJSA -4.93%, EGGUB -3.54%, AYGAZ -3.44%, KATMR -2.59%
