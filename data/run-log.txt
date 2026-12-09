@@ -106,4 +106,4 @@ Tamam: 101 hisse, 0 hata, as-of 2026-12-08 | RSI hazir 101, MACD hazir 101
 Kisa: ENERY, AHGAZ, CCOLA, TOASO
 Orta: ENERY, TOASO, CCOLA, AHGAZ
 Uzun: TKFEN, AHGAZ, TUPRS, ENERY, CCOLA
-Pano yazildi: docs/index.html (47413 bayt)
+Pano yazildi: docs/index.html (47920 bayt)
