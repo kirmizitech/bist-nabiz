@@ -1,4 +1,2 @@
-seans ici veri alinan: 101 / 101
-intraday.json yazildi: 2026-12-08 22:17, ortanca gun -0.22%, kapsam 101
-en cok artan: TURSG +4.62%, MPARK +2.92%, AKSA +2.32%, GLRMK +2.15%, CIMSA +1.90%
-en cok dusen: ALARK -5.10%, ENJSA -4.93%, EGGUB -3.54%, AYGAZ -3.44%, KATMR -2.59%
+seans ici veri alinan: 0 / 101
+bugun icin yeterli bar yok (tatil ya da seans baslamadi); dosya yazilmadi
