@@ -62,7 +62,7 @@ OK   KRDMD     34.12  direnc 37.66,39.24,41.68  destek 30.18,28.38,27.73  20 gun
 OK   LMKDC     19.90  direnc 21.58,23.26,24.82  destek 19.54,17.94  
 OK   MAVI      29.78  direnc 34.16,35.64,36.5  destek -  
 OK   MGROS    389.00  direnc 460.75,476.12,497.0  destek -  
-OK   MPARK    423.00  direnc 432.75,440.0,451.42  destek 419.0,407.17,394.12  SMA50 yukari kesisim; hacim 20 gun ortalamasinin 2.3 kati
+OK   MPARK    423.00  direnc 432.75,440.0,451.42  destek 419.0,407.17,394.12  SMA50 yukari kesisim
 OK   OBAMS      2.83  direnc 3.81,3.88,4.11  destek -  
 OK   ODAS       3.54  direnc 4.94,5.12,5.28  destek -  
 OK   OTKAR    294.00  direnc 318.88,331.75,339.25  destek 292.5,275.0,270.0  
@@ -102,5 +102,5 @@ OK   YKBNK     31.06  direnc 32.36,33.58,34.69  destek 30.61,29.34,27.91
 OK   ZOREN      1.16  direnc 1.7,2.67,2.78  destek 1.05  
 arsiv: 0 yeni sinyal satiri, 0 yeni fiyat satiri
 
-kapanis 2026-12-08 | 101 hisse | 34 ham sinyal | 21 teyitli | 0 basarisiz
+kapanis 2026-12-08 | 101 hisse | 33 ham sinyal | 20 teyitli | 0 basarisiz
 piyasa geneli sayilan turler: 20 gunluk kanalin altina indi
