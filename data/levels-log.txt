@@ -62,7 +62,7 @@ OK   KRDMD     34.12  direnc 37.66,39.24,41.68  destek 30.18,28.38,27.73  20 gun
 OK   LMKDC     19.90  direnc 21.58,23.26,24.82  destek 19.54,17.94  
 OK   MAVI      29.78  direnc 34.16,35.64,36.5  destek -  
 OK   MGROS    389.00  direnc 460.75,476.12,497.0  destek -  
-OK   MPARK    423.00  direnc 432.75,440.0,451.42  destek 419.0,407.17,394.12  SMA50 yukari kesisim
+OK   MPARK    423.00  direnc 432.75,440.0,451.42  destek 419.0,407.17,394.12  SMA50 yukari kesisim; hacim 20 gun ortalamasinin 2.3 kati
 OK   OBAMS      2.83  direnc 3.81,3.88,4.11  destek -  
 OK   ODAS       3.54  direnc 4.94,5.12,5.28  destek -  
 OK   OTKAR    294.00  direnc 318.88,331.75,339.25  destek 292.5,275.0,270.0  
@@ -74,7 +74,7 @@ OK   PGSUS    146.00  direnc 156.6,160.0,166.1  destek 140.5,136.0,114.6
 OK   RGYAS    148.80  direnc 156.13,165.4,168.8  destek 148.0,142.9,136.83  
 OK   RYSAS     22.28  direnc 22.42,23.04,24.35  destek 22.0,20.84,20.2  
 OK   SAHOL     73.80  direnc 80.0,84.62,89.21  destek 71.7  
-OK   SASA       1.29  direnc 1.71,2.42,2.62  destek -  20 gunluk kanalin altina indi; hacim 20 gun ortalamasinin 4.0 kati
+OK   SASA       1.29  direnc 1.71,2.42,2.62  destek -  20 gunluk kanalin altina indi; hacim 20 gun ortalamasinin 3.8 kati
 OK   SISE      30.12  direnc 32.6,34.56,35.52  destek -  20 gunluk kanalin altina indi
 OK   SNGYO      2.14  direnc 2.89,3.24,3.32  destek 2.09  RSI 30'un uzerine cikti
 OK   SOKM      35.38  direnc 36.54,38.13,39.12  destek 35.02,34.21,32.4  
@@ -100,7 +100,7 @@ OK   VAKBN     28.92  direnc 29.11,29.81,31.76  destek 28.44,26.73,25.94  20 gun
 OK   VESTL     11.52  direnc 14.2,16.0,23.06  destek 10.54  
 OK   YKBNK     31.06  direnc 32.36,33.58,34.69  destek 30.61,29.34,27.91  
 OK   ZOREN      1.16  direnc 1.7,2.67,2.78  destek 1.05  
-arsiv: 33 yeni sinyal satiri, 101 yeni fiyat satiri
+arsiv: 1 yeni sinyal satiri, 0 yeni fiyat satiri
 
-kapanis 2026-12-08 | 101 hisse | 33 ham sinyal | 20 teyitli | 0 basarisiz
+kapanis 2026-12-08 | 101 hisse | 34 ham sinyal | 21 teyitli | 0 basarisiz
 piyasa geneli sayilan turler: 20 gunluk kanalin altina indi
