@@ -1,15 +1,15 @@
 firsat: 2026-12-10, 0 aday, defterde 0 kayit (0 izleniyor)
-  [ ] trend_geri     n6088 ort0.21 poz46 t1.79 0.28/0.14 | rejim: {'yukselis': (4707, 0.27, 45), 'dusus': (1381, 0.01, 49)}
-  [ ] kisa_ort       n3280 ort0.14 poz46 t0.52 0.02/0.25 | rejim: {'yukselis': (2025, -0.07, 44), 'dusus': (1255, 0.46, 48)}
+  [ ] trend_geri     n6089 ort0.21 poz46 t1.84 0.28/0.14 | rejim: {'yukselis': (4707, 0.27, 45), 'dusus': (1382, 0.02, 49)}
+  [ ] kisa_ort       n3282 ort0.13 poz46 t0.51 0.01/0.26 | rejim: {'yukselis': (2025, -0.07, 44), 'dusus': (1257, 0.46, 48)}
   [ ] kisa_ort_50    n1963 ort-0.00 poz46 t1.15 -0.17/0.17 | rejim: {'yukselis': (1472, 0.02, 45), 'dusus': (491, -0.06, 48)}
   [ ] kirilim        n4025 ort-0.54 poz43 t-1.60 -0.93/-0.15 | rejim: {'yukselis': (3515, -0.03, 44), 'dusus': (510, -4.06, 36)}
   [ ] altin          n1160 ort-0.17 poz44 t-0.77 -0.02/-0.31 | rejim: {'yukselis': (867, 0.02, 43), 'dusus': (293, -0.73, 46)}
-  [ ] rsi30          n3225 ort0.08 poz45 t-0.29 0.31/-0.14 | rejim: {'yukselis': (1317, -0.05, 43), 'dusus': (1908, 0.18, 46)}
-  [ ] hacimli        n2911 ort-0.90 poz40 t-2.83 -1.25/-0.56 | rejim: {'yukselis': (2213, -0.39, 41), 'dusus': (698, -2.52, 37)}
-  [ ] trend_dizilim  n38586 ort0.08 poz45 t0.53 0.03/0.13 | rejim: {'yukselis': (33894, 0.21, 45), 'dusus': (4692, -0.81, 46)}
+  [ ] rsi30          n3226 ort0.08 poz45 t-0.31 0.3/-0.14 | rejim: {'yukselis': (1317, -0.05, 43), 'dusus': (1909, 0.17, 46)}
+  [ ] hacimli        n2914 ort-0.91 poz40 t-2.84 -1.26/-0.56 | rejim: {'yukselis': (2213, -0.39, 41), 'dusus': (701, -2.53, 37)}
+  [ ] trend_dizilim  n38591 ort0.08 poz45 t0.54 0.03/0.13 | rejim: {'yukselis': (33894, 0.21, 45), 'dusus': (4697, -0.81, 46)}
 karne: {"n10": 0, "n20": 0}
 rejim karnesi: {"yukselis": {"n10": 0, "n20": 0}, "dusus": {"n10": 0, "n20": 0}} | bugun rejim: dusus | uzun veri: True
-piyasa: {'rejim': 'dusus', 'ewSon20': -9.79, 'ust50Pay': 10, 'ewUst20': False, 'ewUst50': False}
+piyasa: {'rejim': 'dusus', 'ewSon20': -10.81, 'ust50Pay': 14, 'ewUst20': False, 'ewUst50': False}
 gecerli: []
   secenek bekle []
 otoTakip: []
