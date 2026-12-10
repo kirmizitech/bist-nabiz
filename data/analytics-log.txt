@@ -4,14 +4,14 @@ TUKAS: bolunme duzeltmesi uygulandi
 veri alinan: 101 / 101
 haftalik seri yazilan: 101
 endeks yazildi: 500 bar, 101 hisse icin goreli guc
-endeksten en guclu 5: CCOLA +22.2, ENERY +19.3, ALARK +16.8, THYAO +14.6, PGSUS +14.3
-endeksten en zayif 5: ULKER -16.4, ODAS -16.2, SOKM -15.9, GRSEL -13.4, OBAMS -12.9
-taban oranlari: 69 hucre, genel 10 gun ortanca -0.26, pozitif pay 48%
-  rsi30-45|ikisinin-altinda|normal|hacim<1: n=2413, 10g ortanca -0.16%, pozitif 48%
-  rsi55-70|ikisinin-ustunde|normal|hacim<1: n=1978, 10g ortanca -1.15%, pozitif 43%
-  rsi55-70|ikisinin-ustunde|normal|hacim1-2: n=1525, 10g ortanca +0.31%, pozitif 51%
-  rsi45-55|ikisinin-ustunde|normal|hacim<1: n=1374, 10g ortanca -0.43%, pozitif 47%
-  rsi30-45|karisik|normal|hacim<1: n=1065, 10g ortanca +0.56%, pozitif 52%
-desenler: 101 hisse, havuz 44375 hisse-gun, 54.7 sn
-  bugunku desen dagilimi: dusen trend kanali 58, zayif dusus 28, dipten donus 4, zayif yukselis 4, tepeden donus 4, yatay sikisma 3
-  simulasyon (20 gun): yon isabeti %57, bant kapsama %37, brier 0.255 (taban 0.248), IC -0.012
+endeksten en guclu 5: ENERY +20.2, CCOLA +18.4, ALARK +16.3, TOASO +15.2, ASTOR +13.8
+endeksten en zayif 5: ODAS -14.3, OBAMS -13.7, SOKM -12.9, GRSEL -10.5, ULKER -10.3
+taban oranlari: 69 hucre, genel 10 gun ortanca -0.3, pozitif pay 48%
+  rsi30-45|ikisinin-altinda|normal|hacim<1: n=2402, 10g ortanca -0.19%, pozitif 48%
+  rsi55-70|ikisinin-ustunde|normal|hacim<1: n=1975, 10g ortanca -1.14%, pozitif 43%
+  rsi55-70|ikisinin-ustunde|normal|hacim1-2: n=1523, 10g ortanca +0.29%, pozitif 51%
+  rsi45-55|ikisinin-ustunde|normal|hacim<1: n=1371, 10g ortanca -0.46%, pozitif 47%
+  rsi30-45|karisik|normal|hacim<1: n=1054, 10g ortanca +0.51%, pozitif 52%
+desenler: 101 hisse, havuz 44377 hisse-gun, 32.7 sn
+  bugunku desen dagilimi: dusen trend kanali 62, zayif dusus 24, zayif yukselis 4, tepeden donus 4, dipten donus 3, yatay sikisma 3, yatay 1
+  simulasyon (20 gun): yon isabeti %56, bant kapsama %38, brier 0.253 (taban 0.247), IC -0.007
