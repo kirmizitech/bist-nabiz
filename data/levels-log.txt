@@ -7,10 +7,10 @@ OK   AKCNS    161.00  direnc 166.35,174.0,178.0  destek 159.7,151.2,137.85
 OK   AKFYE      2.62  direnc 2.77,2.83,2.94  destek 2.54,2.36  
 OK   AKSA      10.28  direnc 10.36,10.78,11.0  destek 10.06,9.74,9.28  
 OK   AKSEN     62.40  direnc 64.1,67.65,73.45  destek 61.15,58.7,57.73  MACD histogrami artiya dondu
-OK   ALARK    103.80  direnc 104.8,107.63,111.04  destek 103.1,101.5,98.37  SMA50 yukari kesisim; hacim 20 gun ortalamasinin 2.2 kati
+OK   ALARK    103.80  direnc 104.8,107.63,111.04  destek 103.1,101.5,98.37  SMA50 yukari kesisim; hacim 20 gun ortalamasinin 2.1 kati
 OK   ALBRK      7.04  direnc 7.46,7.68,8.45  destek 6.66,6.51,6.4  RSI 30'un uzerine cikti
 OK   ALTNY     10.24  direnc 11.02,11.85,13.82  destek 9.59  
-OK   ANHYT     77.75  direnc 83.1,89.8,92.8  destek 75.3,72.2,68.05  20 gunluk kanalin altina indi; hacim 20 gun ortalamasinin 2.6 kati
+OK   ANHYT     77.75  direnc 83.1,89.8,92.8  destek 75.3,72.2,68.05  20 gunluk kanalin altina indi; hacim 20 gun ortalamasinin 2.5 kati
 OK   ANSGR     19.94  direnc 21.87,22.4,23.04  destek 19.85,19.52  
 OK   ARCLK     58.65  direnc 65.8,71.8,94.5  destek -  
 OK   ASELS    350.00  direnc 360.25,385.12,391.25  destek 344.25,333.0,325.25  SMA50 yukari kesisim
@@ -74,7 +74,7 @@ OK   PGSUS    146.20  direnc 156.6,160.0,166.1  destek 140.5,136.0,114.6
 OK   RGYAS    150.80  direnc 156.13,165.4,168.8  destek 148.0,142.9,136.83  
 OK   RYSAS     22.06  direnc 22.42,23.04,24.35  destek 22.0,20.84,20.2  
 OK   SAHOL     73.60  direnc 80.0,84.62,89.21  destek 71.7  
-OK   SASA       1.30  direnc 1.71,2.42,2.62  destek -  hacim 20 gun ortalamasinin 3.1 kati
+OK   SASA       1.30  direnc 1.71,2.42,2.62  destek -  hacim 20 gun ortalamasinin 3.0 kati
 OK   SISE      29.94  direnc 32.6,34.56,35.52  destek -  
 OK   SNGYO      2.17  direnc 2.89,3.24,3.32  destek 2.09  
 OK   SOKM      34.94  direnc 35.32,36.54,38.13  destek 34.21,32.4,31.79  MACD histogrami artiya dondu
@@ -100,6 +100,6 @@ OK   VAKBN     28.64  direnc 29.11,29.81,31.76  destek 28.44,26.73,25.94
 OK   VESTL     11.68  direnc 14.2,16.0,23.06  destek 10.54  
 OK   YKBNK     31.60  direnc 32.36,33.58,34.69  destek 31.27,30.61,29.34  RSI 30'un uzerine cikti
 OK   ZOREN      1.15  direnc 1.7,2.67,2.78  destek 1.05  
-arsiv: 40 yeni sinyal satiri, 101 yeni fiyat satiri
+arsiv: 0 yeni sinyal satiri, 0 yeni fiyat satiri
 
 kapanis 2026-12-09 | 101 hisse | 40 ham sinyal | 40 teyitli | 0 basarisiz
