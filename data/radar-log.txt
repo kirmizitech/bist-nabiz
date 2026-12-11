@@ -1,16 +1,16 @@
-radar: 2026-12-10 kapsam 101 | seans tamamlama: None
-saglam: ['AHGAZ', 'CCOLA', 'TUPRS', 'TRGYO', 'RYSAS', 'MPARK', 'ENERY', 'RGYAS', 'ENTRA', 'BRSAN', 'ENKAI', 'BIMAS', 'TAVHL', 'THYAO', 'KCHOL', 'EREGL', 'KRDMD', 'AEFES', 'GARAN', 'GLYHO']
-zayif : ['EUREN', 'ZOREN', 'OBAMS', 'BINHO', 'ECZYT', 'EGEEN', 'HEKTS', 'ECILC', 'PAHOL', 'BTCIM', 'VESTL', 'SNGYO', 'SASA', 'BERA', 'KATMR', 'BRYAT', 'CANTE', 'KORDS', 'CWENE', 'ULKER']
-bugun eklenen: ['2026-12-10:saglam:EREGL', '2026-12-10:saglam:GARAN', '2026-12-10:zayif:CANTE', '2026-12-10:zayif:CWENE']
-takipte: 28 | haftalik sonuc: 60 | biten: 40
-taban: {"saglam": {"g5": {"n": 934, "dogru": 46, "ortFark": -0.0007}, "g20": {"n": 924, "dogru": 47, "ortFark": 0.0037}}, "zayif": {"g5": {"n": 779, "dogru": 59, "ortFark": -0.0027}, "g20": {"n": 774, "dogru": 60, "ortFark": -0.012}}, "rastgele": {"g5": {"n": 18567, "onde": 45, "geride": 55}, "g20": {"n": 18264, "onde": 45, "geride": 55}}, "bant": {"n": 1697, "ic": 78}, "yillar": {"2022": {"saglam": 48, "zayif": 59}, "2023": {"saglam": 49, "zayif": 65}, "2024": {"saglam": 47, "zayif": 63}, "2025": {"saglam": 47, "zayif": 58}, "2026": {"saglam": 45, "zayif": 53}}, "donem": "2022-12-15 – 2026-12-10"}
+radar: 2026-12-11 kapsam 101 | seans tamamlama: None
+saglam: ['AHGAZ', 'TUPRS', 'CCOLA', 'TRGYO', 'ENTRA', 'RYSAS', 'ENERY', 'RGYAS', 'MPARK', 'TAVHL', 'THYAO', 'BIMAS', 'EREGL', 'ENKAI', 'ENJSA', 'GARAN', 'AEFES', 'GLYHO', 'KRDMD', 'BRSAN']
+zayif : ['ZOREN', 'EUREN', 'OBAMS', 'BINHO', 'HEKTS', 'ECZYT', 'SASA', 'EGEEN', 'ECILC', 'BRYAT', 'VESTL', 'KATMR', 'BTCIM', 'PAHOL', 'SNGYO', 'KORDS', 'BERA', 'CANTE', 'CWENE', 'ULKER']
+bugun eklenen: ['2026-12-11:saglam:EREGL', '2026-12-11:saglam:GARAN', '2026-12-11:zayif:CANTE', '2026-12-11:zayif:CWENE']
+takipte: 26 | haftalik sonuc: 60 | biten: 40
+taban: {"saglam": {"g5": {"n": 927, "dogru": 46, "ortFark": -0.001}, "g20": {"n": 917, "dogru": 47, "ortFark": 0.0041}}, "zayif": {"g5": {"n": 775, "dogru": 59, "ortFark": -0.0022}, "g20": {"n": 770, "dogru": 60, "ortFark": -0.0129}}, "rastgele": {"g5": {"n": 18485, "onde": 45, "geride": 55}, "g20": {"n": 18182, "onde": 45, "geride": 55}}, "bant": {"n": 1686, "ic": 77}, "yillar": {"2022": {"saglam": 50, "zayif": 62}, "2023": {"saglam": 49, "zayif": 66}, "2024": {"saglam": 47, "zayif": 63}, "2025": {"saglam": 47, "zayif": 58}, "2026": {"saglam": 45, "zayif": 53}}, "donem": "2022-12-22 – 2026-12-11"}
 # Canlı kayıtlar (2026-11-27 sonrası)
-   Zayıf halka, bir haftalık: 3 kaydın 3 tanesinde öngörü doğrulandı (%100). 5 yıllık beklenti %59, rastgele seçilmiş bir hisse için %55. Ortalama fark −0,8 puan (5 yıllık −0,3 puan). Örnek henüz az; sonuç şansla kolayca değişebilir.
+   Zayıf halka, bir haftalık: 3 kaydın 3 tanesinde öngörü doğrulandı (%100). 5 yıllık beklenti %59, rastgele seçilmiş bir hisse için %55. Ortalama fark −0,8 puan (5 yıllık −0,2 puan). Örnek henüz az; sonuç şansla kolayca değişebilir.
    Sağlam profil, bir haftalık: 3 kaydın 2 tanesinde öngörü doğrulandı (%67). 5 yıllık beklenti %46, rastgele seçilmiş bir hisse için %45. Ortalama fark +1,5 puan (5 yıllık −0,1 puan). Örnek henüz az; sonuç şansla kolayca değişebilir.
-   Oynaklık bandı: 6 kayıttan 5 tanesinde (%83) hafta sonu fiyatı beklenen bandın içinde kaldı. 5 yıllık beklenti %78.
+   Oynaklık bandı: 6 kayıttan 5 tanesinde (%83) hafta sonu fiyatı beklenen bandın içinde kaldı. 5 yıllık beklenti %77.
 # Geriye dönük kayıtlar (son 60 gün, o günün verisiyle)
-   Zayıf halka, bir haftalık: 43 kaydın 19 tanesinde öngörü doğrulandı (%44). 5 yıllık beklenti %59, rastgele seçilmiş bir hisse için %55. Ortalama fark +1,4 puan (5 yıllık −0,3 puan). Beklentinin altında; bu dönemde ölçüler zayıf çalışıyor.
-   Zayıf halka, 20 günlük: 40 kaydın 26 tanesinde öngörü doğrulandı (%65). 5 yıllık beklenti %60, rastgele seçilmiş bir hisse için %55. Ortalama fark −2,5 puan (5 yıllık −1,2 puan). Beklentiyle uyumlu.
+   Zayıf halka, bir haftalık: 43 kaydın 19 tanesinde öngörü doğrulandı (%44). 5 yıllık beklenti %59, rastgele seçilmiş bir hisse için %55. Ortalama fark +1,4 puan (5 yıllık −0,2 puan). Beklentinin altında; bu dönemde ölçüler zayıf çalışıyor.
+   Zayıf halka, 20 günlük: 40 kaydın 26 tanesinde öngörü doğrulandı (%65). 5 yıllık beklenti %60, rastgele seçilmiş bir hisse için %55. Ortalama fark −2,5 puan (5 yıllık −1,3 puan). Beklentiyle uyumlu.
    Sağlam profil, bir haftalık: 44 kaydın 20 tanesinde öngörü doğrulandı (%45). 5 yıllık beklenti %46, rastgele seçilmiş bir hisse için %45. Ortalama fark −0,2 puan (5 yıllık −0,1 puan). Beklentiyle uyumlu.
    Sağlam profil, 20 günlük: 36 kaydın 22 tanesinde öngörü doğrulandı (%61). 5 yıllık beklenti %47, rastgele seçilmiş bir hisse için %45. Ortalama fark +0,6 puan (5 yıllık +0,4 puan). Beklentinin üzerinde.
-   Oynaklık bandı: 87 kayıttan 68 tanesinde (%78) hafta sonu fiyatı beklenen bandın içinde kaldı. 5 yıllık beklenti %78.
+   Oynaklık bandı: 87 kayıttan 68 tanesinde (%78) hafta sonu fiyatı beklenen bandın içinde kaldı. 5 yıllık beklenti %77.
