@@ -3,15 +3,15 @@ FENER: bolunme duzeltmesi uygulandi
 TUKAS: bolunme duzeltmesi uygulandi
 veri alinan: 101 / 101
 haftalik seri yazilan: 101
-endeks yazildi: 500 bar, 101 hisse icin goreli guc
-endeksten en guclu 5: ENERY +20.2, CCOLA +18.4, ALARK +16.3, TOASO +15.2, ASTOR +13.8
-endeksten en zayif 5: ODAS -14.3, OBAMS -13.7, SOKM -12.9, GRSEL -10.5, ULKER -10.3
-taban oranlari: 69 hucre, genel 10 gun ortanca -0.3, pozitif pay 48%
-  rsi30-45|ikisinin-altinda|normal|hacim<1: n=2402, 10g ortanca -0.19%, pozitif 48%
-  rsi55-70|ikisinin-ustunde|normal|hacim<1: n=1975, 10g ortanca -1.14%, pozitif 43%
-  rsi55-70|ikisinin-ustunde|normal|hacim1-2: n=1523, 10g ortanca +0.29%, pozitif 51%
-  rsi45-55|ikisinin-ustunde|normal|hacim<1: n=1371, 10g ortanca -0.46%, pozitif 47%
-  rsi30-45|karisik|normal|hacim<1: n=1054, 10g ortanca +0.51%, pozitif 52%
-desenler: 101 hisse, havuz 44377 hisse-gun, 32.7 sn
-  bugunku desen dagilimi: dusen trend kanali 62, zayif dusus 24, zayif yukselis 4, tepeden donus 4, dipten donus 3, yatay sikisma 3, yatay 1
-  simulasyon (20 gun): yon isabeti %56, bant kapsama %38, brier 0.253 (taban 0.247), IC -0.007
+endeks yazildi: 502 bar, 101 hisse icin goreli guc
+endeksten en guclu 5: TOASO +27.5, ENERY +20.8, ISDMR +14.9, AHGAZ +14.3, CCOLA +13.9
+endeksten en zayif 5: BINHO -17.7, ODAS -15.0, MAVI -14.7, SOKM -11.6, ZOREN -11.2
+taban oranlari: 70 hucre, genel 10 gun ortanca -0.39, pozitif pay 48%
+  rsi30-45|ikisinin-altinda|normal|hacim<1: n=2422, 10g ortanca -0.39%, pozitif 47%
+  rsi55-70|ikisinin-ustunde|normal|hacim<1: n=1981, 10g ortanca -1.17%, pozitif 43%
+  rsi55-70|ikisinin-ustunde|normal|hacim1-2: n=1526, 10g ortanca +0.25%, pozitif 51%
+  rsi45-55|ikisinin-ustunde|normal|hacim<1: n=1367, 10g ortanca -0.49%, pozitif 47%
+  rsi30-45|ikisinin-altinda|genis|hacim<1: n=1048, 10g ortanca -1.09%, pozitif 44%
+desenler: 101 hisse, havuz 44581 hisse-gun, 53.3 sn
+  bugunku desen dagilimi: dusen trend kanali 53, zayif dusus 32, zayif yukselis 6, tepeden donus 4, dipten donus 3, yatay sikisma 2, yatay 1
+  simulasyon (20 gun): yon isabeti %58, bant kapsama %41, brier 0.244 (taban 0.244), IC 0.018
