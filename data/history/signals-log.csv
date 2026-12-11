@@ -786,3 +786,9 @@ date,ticker,kind,volRatio,confirmed,marketWide,price
 2026-12-11,DOHOL,20 gunluk kanalin altina indi,0.14,0,1,14.19
 2026-12-11,VAKBN,20 gunluk kanalin altina indi,0.18,0,1,28.32
 2026-12-11,ZOREN,20 gunluk kanalin altina indi,0.09,0,1,1.12
+2026-12-11,CCOLA,SMA50 asagi kesisim,0.12,1,0,77.65
+2026-12-11,CIMSA,SMA50 asagi kesisim,0.25,1,0,39.86
+2026-12-11,GARAN,SMA50 asagi kesisim,0.24,1,0,135.8
+2026-12-11,MGROS,MACD histogrami artiya dondu,0.27,1,0,404.0
+2026-12-11,OBAMS,MACD histogrami artiya dondu,0.41,1,0,2.99
+2026-12-11,TTRAK,MACD histogrami artiya dondu,0.25,1,0,303.0
