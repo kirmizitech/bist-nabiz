@@ -753,3 +753,32 @@ date,ticker,kind,volRatio,confirmed,marketWide,price
 2026-12-10,TSKB,hacim sicramasi,2.91,1,0,8.47
 2026-12-10,TTKOM,RSI 30'un uzerine cikti,1.45,1,0,41.8
 2026-12-10,TURSG,RSI 30'un uzerine cikti,0.94,1,0,2.78
+2026-12-11,AEFES,MACD histogrami artiya dondu,0.1,1,0,15.35
+2026-12-11,ALARK,SMA50 asagi kesisim,0.16,1,0,101.0
+2026-12-11,ALARK,SMA200 asagi kesisim,0.16,1,0,101.0
+2026-12-11,ALARK,MACD histogrami eksiye dondu,0.16,1,0,101.0
+2026-12-11,ANHYT,20 gunluk kanalin altina indi,0.29,1,0,75.85
+2026-12-11,ARCLK,MACD histogrami artiya dondu,0.09,1,0,58.75
+2026-12-11,AYGAZ,20 gunluk kanalin altina indi,0.17,1,0,227.1
+2026-12-11,BRSAN,SMA50 asagi kesisim,0.12,1,0,644.0
+2026-12-11,BRSAN,MACD histogrami eksiye dondu,0.12,1,0,644.0
+2026-12-11,BTCIM,MACD histogrami artiya dondu,0.05,1,0,1.61
+2026-12-11,CCOLA,MACD histogrami eksiye dondu,0.07,1,0,77.6
+2026-12-11,CWENE,SMA50 asagi kesisim,0.08,1,0,16.83
+2026-12-11,ENERY,20 gunluk kanalin ustune cikti,0.15,1,0,15.74
+2026-12-11,FENER,20 gunluk kanalin altina indi,0.07,1,0,1.66
+2026-12-11,FROTO,20 gunluk kanalin altina indi,0.24,1,0,61.55
+2026-12-11,GLYHO,20 gunluk kanalin altina indi,0.13,1,0,13.66
+2026-12-11,ISDMR,20 gunluk kanalin ustune cikti,0.43,1,0,52.7
+2026-12-11,ISMEN,MACD histogrami artiya dondu,0.12,1,0,24.66
+2026-12-11,KATMR,MACD histogrami eksiye dondu,0.08,1,0,1.1
+2026-12-11,KCAER,20 gunluk kanalin altina indi,0.15,1,0,9.51
+2026-12-11,MAVI,20 gunluk kanalin altina indi,0.94,1,0,25.84
+2026-12-11,OYAKC,20 gunluk kanalin altina indi,0.19,1,0,16.51
+2026-12-11,SOKM,20 gunluk kanalin altina indi,0.09,1,0,34.66
+2026-12-11,TAVHL,SMA50 yukari kesisim,0.23,1,0,286.25
+2026-12-11,TAVHL,SMA200 yukari kesisim,0.23,1,0,286.25
+2026-12-11,TCKRC,20 gunluk kanalin altina indi,0.11,1,0,109.5
+2026-12-11,TOASO,20 gunluk kanalin ustune cikti,0.38,1,0,273.75
+2026-12-11,TSKB,20 gunluk kanalin altina indi,0.26,1,0,8.31
+2026-12-11,TURSG,RSI 30'un uzerine cikti,0.16,1,0,2.73
