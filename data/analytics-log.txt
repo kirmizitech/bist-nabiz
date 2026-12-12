@@ -4,14 +4,14 @@ TUKAS: bolunme duzeltmesi uygulandi
 veri alinan: 101 / 101
 haftalik seri yazilan: 101
 endeks yazildi: 502 bar, 101 hisse icin goreli guc
-endeksten en guclu 5: TOASO +27.5, ENERY +20.8, ISDMR +14.9, AHGAZ +14.3, CCOLA +13.9
-endeksten en zayif 5: BINHO -17.7, ODAS -15.0, MAVI -14.7, SOKM -11.6, ZOREN -11.2
+endeksten en guclu 5: TOASO +26.0, ENERY +20.6, THYAO +16.4, BRSAN +13.7, AHGAZ +13.4
+endeksten en zayif 5: BINHO -15.9, ODAS -14.6, MAVI -12.3, SOKM -11.4, ULKER -10.7
 taban oranlari: 70 hucre, genel 10 gun ortanca -0.39, pozitif pay 48%
   rsi30-45|ikisinin-altinda|normal|hacim<1: n=2422, 10g ortanca -0.39%, pozitif 47%
   rsi55-70|ikisinin-ustunde|normal|hacim<1: n=1981, 10g ortanca -1.17%, pozitif 43%
   rsi55-70|ikisinin-ustunde|normal|hacim1-2: n=1526, 10g ortanca +0.25%, pozitif 51%
   rsi45-55|ikisinin-ustunde|normal|hacim<1: n=1367, 10g ortanca -0.49%, pozitif 47%
   rsi30-45|ikisinin-altinda|genis|hacim<1: n=1048, 10g ortanca -1.09%, pozitif 44%
-desenler: 101 hisse, havuz 44581 hisse-gun, 53.3 sn
-  bugunku desen dagilimi: dusen trend kanali 53, zayif dusus 32, zayif yukselis 6, tepeden donus 4, dipten donus 3, yatay sikisma 2, yatay 1
-  simulasyon (20 gun): yon isabeti %58, bant kapsama %41, brier 0.244 (taban 0.244), IC 0.018
+desenler: 101 hisse, havuz 44581 hisse-gun, 46.6 sn
+  bugunku desen dagilimi: dusen trend kanali 53, zayif dusus 29, zayif yukselis 6, tepeden donus 4, dipten donus 3, yatay sikisma 3, hacimli dip kirilimi 2, yatay 1
+  simulasyon (20 gun): yon isabeti %58, bant kapsama %41, brier 0.244 (taban 0.244), IC 0.016
