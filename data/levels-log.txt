@@ -60,7 +60,7 @@ OK   KCHOL    178.60  direnc 181.7,187.47,190.5  destek 178.56,172.8,169.5  20 g
 OK   KORDS      2.17  direnc 2.35,2.68,2.77  destek 2.12  
 OK   KRDMD     35.16  direnc 37.66,39.24,41.68  destek 34.28,30.18,28.38  
 OK   LMKDC     19.37  direnc 21.58,23.26,24.82  destek 17.94  
-OK   MAVI      27.02  direnc 34.16,35.64,36.5  destek -  20 gunluk kanalin altina indi; hacim 20 gun ortalamasinin 5.0 kati
+OK   MAVI      27.02  direnc 34.16,35.64,36.5  destek -  20 gunluk kanalin altina indi; hacim 20 gun ortalamasinin 3.5 kati
 OK   MGROS    402.75  direnc 424.5,460.75,476.12  destek 393.75  MACD histogrami artiya dondu
 OK   MPARK    439.75  direnc 440.0,451.42,459.0  destek 435.83,419.0,407.17  
 OK   OBAMS      2.94  direnc 3.81,3.88,4.11  destek -  MACD histogrami artiya dondu
@@ -82,7 +82,7 @@ OK   TABGD    166.00  direnc 169.6,173.3,179.8  destek 163.9,160.08,155.0
 OK   TAVHL    291.25  direnc 293.08,309.7,333.75  destek 290.0,277.12,267.25  SMA200 yukari kesisim
 OK   TCELL     77.85  direnc 96.28,98.68,101.25  destek -  
 OK   TCKRC    111.80  direnc 113.2,134.37,147.2  destek 108.2,104.9,92.35  
-OK   THYAO    334.00  direnc 339.5,346.25,354.0  destek 323.0,304.9,295.45  20 gunluk kanalin ustune cikti
+OK   THYAO    334.00  direnc 339.5,346.25,354.0  destek 323.0,304.9,295.45  20 gunluk kanalin ustune cikti; hacim 20 gun ortalamasinin 2.7 kati
 OK   TKFEN    186.60  direnc 199.7,203.0,214.0  destek 183.9,181.1,165.8  
 OK   TOASO    272.25  direnc 275.5,285.67,291.5  destek 265.0,257.45,251.88  
 OK   TRALT     35.82  direnc 36.34,40.36,41.04  destek 34.92,34.12,31.98  
@@ -102,4 +102,4 @@ OK   YKBNK     31.40  direnc 32.36,33.58,34.69  destek 31.27,30.61,29.34
 OK   ZOREN      1.16  direnc 1.7,2.67,2.78  destek 1.05  RSI 30'un uzerine cikti
 arsiv: 0 yeni sinyal satiri, 0 yeni fiyat satiri
 
-kapanis 2026-12-11 | 101 hisse | 37 ham sinyal | 37 teyitli | 0 basarisiz
+kapanis 2026-12-11 | 101 hisse | 38 ham sinyal | 38 teyitli | 0 basarisiz
