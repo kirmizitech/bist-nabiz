@@ -9,7 +9,7 @@ firsat: 2026-12-15, 0 aday, defterde 0 kayit (0 izleniyor)
   [ ] trend_dizilim  n38509 ort0.09 poz45 t0.69 0.05/0.13 | rejim: {'yukselis': (33796, 0.22, 45), 'dusus': (4713, -0.8, 46)}
 karne: {"n10": 0, "n20": 0}
 rejim karnesi: {"yukselis": {"n10": 0, "n20": 0}, "dusus": {"n10": 0, "n20": 0}} | bugun rejim: dusus | uzun veri: True
-piyasa: {'rejim': 'dusus', 'ewSon20': -9.31, 'ust50Pay': 17, 'ewUst20': False, 'ewUst50': False}
+piyasa: {'rejim': 'dusus', 'ewSon20': -9.79, 'ust50Pay': 16, 'ewUst20': False, 'ewUst50': False}
 gecerli: []
   secenek bekle []
 otoTakip: []
