@@ -5,11 +5,11 @@ firsat: 2026-12-15, 0 aday, defterde 0 kayit (0 izleniyor)
   [ ] kirilim        n4023 ort-0.54 poz43 t-1.63 -0.94/-0.14 | rejim: {'yukselis': (3512, -0.03, 44), 'dusus': (511, -4.05, 37)}
   [ ] altin          n1157 ort-0.17 poz44 t-0.79 -0.05/-0.29 | rejim: {'yukselis': (863, 0.01, 43), 'dusus': (294, -0.71, 47)}
   [ ] rsi30          n3225 ort0.08 poz45 t-0.38 0.29/-0.14 | rejim: {'yukselis': (1314, -0.06, 43), 'dusus': (1911, 0.17, 46)}
-  [ ] hacimli        n2915 ort-0.93 poz40 t-2.93 -1.28/-0.58 | rejim: {'yukselis': (2207, -0.41, 41), 'dusus': (708, -2.55, 37)}
+  [ ] hacimli        n2915 ort-0.93 poz40 t-2.94 -1.28/-0.58 | rejim: {'yukselis': (2207, -0.41, 41), 'dusus': (708, -2.55, 37)}
   [ ] trend_dizilim  n38509 ort0.09 poz45 t0.69 0.05/0.13 | rejim: {'yukselis': (33796, 0.22, 45), 'dusus': (4713, -0.8, 46)}
 karne: {"n10": 0, "n20": 0}
 rejim karnesi: {"yukselis": {"n10": 0, "n20": 0}, "dusus": {"n10": 0, "n20": 0}} | bugun rejim: dusus | uzun veri: True
-piyasa: {'rejim': 'dusus', 'ewSon20': -9.79, 'ust50Pay': 16, 'ewUst20': False, 'ewUst50': False}
+piyasa: {'rejim': 'dusus', 'ewSon20': -9.82, 'ust50Pay': 16, 'ewUst20': False, 'ewUst50': False}
 gecerli: []
   secenek bekle []
 otoTakip: []
