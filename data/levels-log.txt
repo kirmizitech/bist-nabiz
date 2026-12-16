@@ -26,7 +26,7 @@ OK   CANTE      0.77  direnc 1.04,1.24,1.33  destek -  20 gunluk kanalin altina 
 OK   CCOLA     79.45  direnc 80.4,82.02,84.13  destek 76.5,75.34,73.3  
 OK   CIMSA     40.36  direnc 43.59,44.82,47.19  destek 39.42,37.74,36.76  
 OK   CVKMD     10.30  direnc 12.14,12.93,13.33  destek 10.05,6.28,5.05  20 gunluk kanalin altina indi
-OK   CWENE     15.00  direnc 16.46,17.49,18.1  destek 14.53,13.93,12.69  20 gunluk kanalin altina indi; hacim 20 gun ortalamasinin 3.9 kati
+OK   CWENE     15.00  direnc 16.46,17.49,18.1  destek 14.53,13.93,12.69  20 gunluk kanalin altina indi; hacim 20 gun ortalamasinin 2.6 kati
 OK   DOAS     104.40  direnc 117.1,149.2,167.7  destek -  20 gunluk kanalin altina indi
 OK   DOHOL     18.01  direnc 18.27,18.61,19.0  destek 17.4,16.85,16.43  20 gunluk kanalin ustune cikti; hacim 20 gun ortalamasinin 3.3 kati
 OK   ECILC     44.40  direnc 45.71,46.54,48.19  destek 43.89,42.54,41.2  
