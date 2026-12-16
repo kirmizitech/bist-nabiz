@@ -848,3 +848,6 @@ date,ticker,kind,volRatio,confirmed,marketWide,price
 2026-12-15,GARAN,SMA50 asagi kesisim,0.78,1,0,136.6
 2026-12-15,PGSUS,20 gunluk kanalin ustune cikti,1.45,1,0,165.5
 2026-12-15,VAKBN,hacim sicramasi,2.1,1,0,27.2
+2026-12-15,ENTRA,SMA200 yukari kesisim,1.01,1,0,4.57
+2026-12-15,KARSN,hacim sicramasi,2.48,1,0,6.36
+2026-12-15,ODAS,RSI 30'un uzerine cikti,0.93,1,0,3.61
