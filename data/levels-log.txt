@@ -22,20 +22,20 @@ OK   BINHO      2.90  direnc 4.24,4.7,6.49  destek 2.77
 OK   BRSAN    697.00  direnc 710.33,731.0,759.5  destek 676.5,622.33,605.88  
 OK   BRYAT   1222.00  direnc 1394.0,1546.0,1752.0  destek 1159.0,1086.5  hacim 20 gun ortalamasinin 2.1 kati
 OK   BTCIM      1.83  direnc 1.99,2.06,3.86  destek 1.57,1.36  
-OK   CANTE      0.77  direnc 1.04,1.24,1.33  destek -  hacim 20 gun ortalamasinin 2.3 kati
+OK   CANTE      0.77  direnc 1.04,1.24,1.33  destek -  hacim 20 gun ortalamasinin 2.2 kati
 OK   CCOLA     80.20  direnc 80.4,82.02,84.13  destek 79.75,76.5,75.34  
 OK   CIMSA     40.66  direnc 43.59,44.82,47.19  destek 39.42,37.74,36.76  
 OK   CVKMD     10.47  direnc 12.14,12.93,13.33  destek 10.05,6.28,5.05  
 OK   CWENE     14.85  direnc 16.46,17.49,18.1  destek 14.53,13.93,12.69  20 gunluk kanalin altina indi
 OK   DOAS     104.70  direnc 117.1,149.2,167.7  destek -  
-OK   DOHOL     17.87  direnc 18.27,18.61,19.0  destek 17.4,16.85,16.43  hacim 20 gun ortalamasinin 4.2 kati
+OK   DOHOL     17.87  direnc 18.27,18.61,19.0  destek 17.4,16.85,16.43  hacim 20 gun ortalamasinin 4.1 kati
 OK   ECILC     44.16  direnc 45.71,46.86,48.19  destek 43.89,42.54,41.2  
 OK   ECZYT    138.10  direnc 165.4,185.0,188.8  destek 132.75,130.0  
 OK   EGEEN   4110.00  direnc 5062.5,5373.75,5600.0  destek 3877.5,3512.5  MACD histogrami artiya dondu
 OK   EGGUB     72.50  direnc 73.0,78.45,80.2  destek 70.2,66.7,62.6  
 OK   EKGYO     14.84  direnc 14.98,15.31,16.31  destek 14.16,13.5,12.58  RSI 30'un uzerine cikti
 OK   ENERY     16.26  direnc -  destek 13.75,11.72,10.89  20 gunluk kanalin ustune cikti
-OK   ENJSA    106.00  direnc 111.8,117.18,119.3  destek 105.12,102.4,99.1  hacim 20 gun ortalamasinin 2.0 kati
+OK   ENJSA    106.00  direnc 111.8,117.18,119.3  destek 105.12,102.4,99.1  
 OK   ENKAI     77.90  direnc 77.97,82.23,84.55  destek 77.2,75.2,72.55  
 OK   ENTRA      4.62  direnc 4.66,4.77,4.86  destek 4.59,4.52,4.38  SMA200 yukari kesisim; MACD histogrami artiya dondu
 OK   EREGL     29.90  direnc 30.38,31.22,32.71  destek 29.16,28.62,27.28  
@@ -45,12 +45,12 @@ OK   FROTO     61.65  direnc 71.0,76.8,81.55  destek -
 OK   GARAN    138.70  direnc 138.72,144.8,147.7  destek 137.38,133.44,128.6  SMA50 yukari kesisim
 OK   GLRMK    113.90  direnc 118.25,134.0,137.0  destek 105.6,101.7,97.45  
 OK   GLYHO     14.00  direnc 15.09,15.51,16.11  destek 13.52,13.1,11.69  
-OK   GRSEL    212.60  direnc 238.8,275.88,287.25  destek 195.1,191.1,187.8  hacim 20 gun ortalamasinin 2.4 kati; RSI 30'un uzerine cikti
+OK   GRSEL    212.60  direnc 238.8,275.88,287.25  destek 195.1,191.1,187.8  hacim 20 gun ortalamasinin 2.3 kati; RSI 30'un uzerine cikti
 OK   GUBRF    264.75  direnc 275.62,283.0,294.45  destek 260.94,254.12,244.25  
 OK   GWIND     17.53  direnc 20.14,23.46,23.95  destek 16.9,15.8  
 OK   HALKB     35.12  direnc 38.28,42.01,44.7  destek 35.01,32.14,26.74  
 OK   HEKTS      1.42  direnc 1.65,1.92,2.25  destek 1.36  
-OK   ISCTR     11.07  direnc 11.25,12.08,13.32  destek 10.77,10.07  hacim 20 gun ortalamasinin 2.1 kati
+OK   ISCTR     11.07  direnc 11.25,12.08,13.32  destek 10.77,10.07  hacim 20 gun ortalamasinin 2.0 kati
 OK   ISDMR     51.50  direnc 55.2,59.5,61.9  destek 49.74,47.26,46.18  
 OK   ISMEN     25.16  direnc 28.98,36.06,37.4  destek 24.6,23.5  
 OK   KARSN      6.14  direnc 7.26,8.08,9.78  destek 6.13  
@@ -72,7 +72,7 @@ OK   PARSN     42.72  direnc 47.46,54.1,61.55  destek 41.88
 OK   PETKM     14.67  direnc 15.88,17.06,17.36  destek 14.54,14.1  
 OK   PGSUS    165.60  direnc 166.1,183.2,187.7  destek 162.55,148.0,145.0  
 OK   RGYAS    153.00  direnc 156.13,165.4,168.8  destek 151.1,147.4,142.9  
-OK   RYSAS     22.34  direnc 22.42,23.04,24.35  destek 22.0,21.38,20.84  hacim 20 gun ortalamasinin 2.1 kati
+OK   RYSAS     22.34  direnc 22.42,23.04,24.35  destek 22.0,21.38,20.84  hacim 20 gun ortalamasinin 2.0 kati
 OK   SAHOL     73.85  direnc 80.0,84.62,89.21  destek 72.1  MACD histogrami artiya dondu
 OK   SASA       1.25  direnc 1.71,2.42,2.62  destek -  RSI 30'un uzerine cikti
 OK   SISE      30.40  direnc 32.6,34.56,35.52  destek 30.16  MACD histogrami artiya dondu
@@ -102,4 +102,4 @@ OK   YKBNK     31.02  direnc 32.36,33.58,34.69  destek 30.57,29.34,27.91  RSI 30
 OK   ZOREN      1.15  direnc 1.7,2.67,2.78  destek 1.05  
 arsiv: 0 yeni sinyal satiri, 0 yeni fiyat satiri
 
-kapanis 2026-12-17 | 101 hisse | 34 ham sinyal | 34 teyitli | 0 basarisiz
+kapanis 2026-12-17 | 101 hisse | 33 ham sinyal | 33 teyitli | 0 basarisiz
