@@ -106,4 +106,4 @@ Tamam: 101 hisse, 0 hata, as-of 2026-12-17 | RSI hazir 101, MACD hazir 101
 Kisa: DOHOL, TTRAK, BTCIM, PGSUS, ALTNY
 Orta: TOASO, PGSUS, ENERY, THYAO, DOHOL
 Uzun: TKFEN, AHGAZ, TUPRS, ENERY, BIMAS
-Pano yazildi: docs/index.html (47316 bayt)
+Pano yazildi: docs/index.html (47827 bayt)
