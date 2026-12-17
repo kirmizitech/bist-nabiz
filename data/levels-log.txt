@@ -6,7 +6,7 @@ OK   AKBNK     57.00  direnc 60.7,63.95,67.45  destek 56.72,53.05,50.6  RSI 30'u
 OK   AKCNS    150.50  direnc 152.63,160.95,166.35  destek 137.85,132.42,128.5  20 gunluk kanalin altina indi
 OK   AKFYE      2.58  direnc 2.76,2.83,2.94  destek 2.54,2.36  
 OK   AKSA       9.89  direnc 10.36,10.78,11.0  destek 9.75,9.28,8.99  
-OK   AKSEN     64.55  direnc 67.65,73.45,75.65  destek 62.75,61.15,58.7  
+OK   AKSEN     64.55  direnc 67.65,73.45,75.65  destek 62.75,61.15,58.7  hacim 20 gun ortalamasinin 2.7 kati
 OK   ALARK    105.60  direnc 107.63,111.04,116.65  destek 104.8,103.1,101.5  SMA50 yukari kesisim
 OK   ALBRK      6.64  direnc 6.9,7.46,7.68  destek 6.51,6.4,5.97  20 gunluk kanalin altina indi
 OK   ALTNY     11.00  direnc 11.02,11.85,13.82  destek 9.89,9.59  
@@ -45,7 +45,7 @@ OK   FROTO     61.65  direnc 71.0,76.8,81.55  destek -
 OK   GARAN    138.70  direnc 138.72,144.8,147.7  destek 137.38,133.44,128.6  SMA50 yukari kesisim
 OK   GLRMK    113.90  direnc 118.25,134.0,137.0  destek 105.6,101.7,97.45  
 OK   GLYHO     14.00  direnc 15.09,15.51,16.11  destek 13.52,13.1,11.69  
-OK   GRSEL    212.60  direnc 238.8,275.88,287.25  destek 195.1,191.1,187.8  hacim 20 gun ortalamasinin 2.3 kati; RSI 30'un uzerine cikti
+OK   GRSEL    212.60  direnc 238.8,275.88,287.25  destek 195.1,191.1,187.8  hacim 20 gun ortalamasinin 3.3 kati; RSI 30'un uzerine cikti
 OK   GUBRF    264.75  direnc 275.62,283.0,294.45  destek 260.94,254.12,244.25  
 OK   GWIND     17.53  direnc 20.14,23.46,23.95  destek 16.9,15.8  
 OK   HALKB     35.12  direnc 38.28,42.01,44.7  destek 35.01,32.14,26.74  
@@ -100,6 +100,6 @@ OK   VAKBN     26.60  direnc 27.62,28.27,29.11  destek 25.94,24.96,24.56
 OK   VESTL     12.00  direnc 13.08,14.2,16.0  destek 11.79,11.14,10.54  
 OK   YKBNK     31.02  direnc 32.36,33.58,34.69  destek 30.57,29.34,27.91  RSI 30'un uzerine cikti
 OK   ZOREN      1.15  direnc 1.7,2.67,2.78  destek 1.05  
-arsiv: 0 yeni sinyal satiri, 0 yeni fiyat satiri
+arsiv: 1 yeni sinyal satiri, 0 yeni fiyat satiri
 
-kapanis 2026-12-17 | 101 hisse | 33 ham sinyal | 33 teyitli | 0 basarisiz
+kapanis 2026-12-17 | 101 hisse | 34 ham sinyal | 34 teyitli | 0 basarisiz
