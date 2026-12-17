@@ -1,15 +1,15 @@
-firsat: 2026-12-16, 0 aday, defterde 0 kayit (0 izleniyor)
-  [ ] trend_geri     n6083 ort0.21 poz46 t1.98 0.26/0.17 | rejim: {'yukselis': (4698, 0.26, 45), 'dusus': (1385, 0.05, 49)}
+firsat: 2026-12-17, 0 aday, defterde 0 kayit (0 izleniyor)
+  [ ] trend_geri     n6084 ort0.21 poz46 t1.94 0.26/0.17 | rejim: {'yukselis': (4698, 0.26, 45), 'dusus': (1386, 0.04, 49)}
   [ ] kisa_ort       n3264 ort0.15 poz46 t0.62 0.04/0.27 | rejim: {'yukselis': (2006, -0.04, 44), 'dusus': (1258, 0.47, 48)}
   [ ] kisa_ort_50    n1954 ort-0.00 poz46 t1.19 -0.14/0.14 | rejim: {'yukselis': (1463, 0.02, 45), 'dusus': (491, -0.06, 48)}
   [ ] kirilim        n4023 ort-0.54 poz43 t-1.63 -0.94/-0.14 | rejim: {'yukselis': (3512, -0.03, 44), 'dusus': (511, -4.05, 37)}
   [ ] altin          n1158 ort-0.16 poz44 t-0.75 -0.06/-0.27 | rejim: {'yukselis': (863, 0.01, 43), 'dusus': (295, -0.67, 47)}
   [ ] rsi30          n3225 ort0.08 poz45 t-0.38 0.29/-0.14 | rejim: {'yukselis': (1314, -0.06, 43), 'dusus': (1911, 0.17, 46)}
-  [ ] hacimli        n2915 ort-0.93 poz40 t-2.93 -1.28/-0.58 | rejim: {'yukselis': (2207, -0.41, 41), 'dusus': (708, -2.55, 37)}
-  [ ] trend_dizilim  n38514 ort0.09 poz45 t0.73 0.05/0.14 | rejim: {'yukselis': (33796, 0.22, 45), 'dusus': (4718, -0.79, 46)}
+  [ ] hacimli        n2915 ort-0.93 poz40 t-2.94 -1.28/-0.58 | rejim: {'yukselis': (2207, -0.41, 41), 'dusus': (708, -2.55, 37)}
+  [ ] trend_dizilim  n38519 ort0.09 poz45 t0.76 0.05/0.14 | rejim: {'yukselis': (33796, 0.22, 45), 'dusus': (4723, -0.78, 46)}
 karne: {"n10": 0, "n20": 0}
 rejim karnesi: {"yukselis": {"n10": 0, "n20": 0}, "dusus": {"n10": 0, "n20": 0}} | bugun rejim: dusus | uzun veri: True
-piyasa: {'rejim': 'dusus', 'ewSon20': -9.03, 'ust50Pay': 15, 'ewUst20': False, 'ewUst50': False}
+piyasa: {'rejim': 'dusus', 'ewSon20': -7.25, 'ust50Pay': 18, 'ewUst20': False, 'ewUst50': False}
 gecerli: []
   secenek bekle []
 otoTakip: []
