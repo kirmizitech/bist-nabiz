@@ -1,4 +1,4 @@
 seans ici veri alinan: 101 / 101
-intraday.json yazildi: 2026-12-18 16:37, ortanca gun 0.14%, kapsam 101
-en cok artan: TUPRS +4.57%, HEKTS +4.23%, FROTO +3.89%, SASA +3.20%, TTRAK +3.14%
-en cok dusen: CVKMD -5.06%, PARSN -4.63%, AHGAZ -4.36%, VESTL -2.92%, TRALT -2.35%
+intraday.json yazildi: 2026-12-18 21:38, ortanca gun 0.28%, kapsam 101
+en cok artan: TUPRS +5.86%, AYGAZ +4.04%, HEKTS +3.52%, TTRAK +3.36%, VESTL +3.33%
+en cok dusen: AHGAZ -9.66%, ENERY -7.75%, CVKMD -5.64%, PARSN -4.78%, TRENJ -4.74%
