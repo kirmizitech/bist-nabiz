@@ -68,13 +68,13 @@ OK   ODAS       3.41  direnc 4.94,5.12,5.28  destek -
 OK   OTKAR    311.50  direnc 318.88,331.75,339.25  destek 307.5,291.7,275.0  SMA50 yukari kesisim
 OK   OYAKC     17.68  direnc 18.98,20.04,21.44  destek 17.61,16.42  
 OK   PAHOL      0.65  direnc 0.93,1.07,1.36  destek 0.63  
-OK   PARSN     40.68  direnc 47.46,54.1,61.55  destek -  20 gunluk kanalin altina indi; MACD histogrami eksiye dondu; hacim 20 gun ortalamasinin 3.2 kati
+OK   PARSN     40.68  direnc 47.46,54.1,61.55  destek -  20 gunluk kanalin altina indi; MACD histogrami eksiye dondu; hacim 20 gun ortalamasinin 4.2 kati
 OK   PETKM     14.81  direnc 15.88,17.06,17.36  destek 14.54,14.1  
 OK   PGSUS    167.90  direnc 183.2,187.7,190.6  destek 162.55,148.0,145.0  20 gunluk kanalin ustune cikti
 OK   RGYAS    153.50  direnc 156.13,165.4,168.8  destek 151.1,147.4,142.9  
 OK   RYSAS     22.46  direnc 23.04,24.2,26.01  destek 22.0,21.38,20.84  
 OK   SAHOL     74.30  direnc 80.0,84.62,89.21  destek 74.07,72.1  
-OK   SASA       1.28  direnc 1.71,2.42,2.62  destek 1.26  MACD histogrami artiya dondu; hacim 20 gun ortalamasinin 4.5 kati
+OK   SASA       1.28  direnc 1.71,2.42,2.62  destek 1.26  MACD histogrami artiya dondu; hacim 20 gun ortalamasinin 3.1 kati
 OK   SISE      30.78  direnc 32.6,34.56,35.52  destek 30.16,29.36  
 OK   SNGYO      2.04  direnc 2.89,3.24,3.32  destek -  20 gunluk kanalin altina indi; MACD histogrami eksiye dondu
 OK   SOKM      35.84  direnc 36.54,38.13,39.12  destek 35.02,34.26,32.4  RSI 30'un uzerine cikti
