@@ -1,7 +1,7 @@
 radar: 2026-12-18 kapsam 101 | seans tamamlama: None
-saglam: ['AHGAZ', 'CCOLA', 'TUPRS', 'ENERY', 'ENTRA', 'BIMAS', 'RYSAS', 'MPARK', 'TRGYO', 'RGYAS', 'TAVHL', 'ENKAI', 'GLYHO', 'BRSAN', 'ASELS', 'GARAN', 'THYAO', 'ALARK', 'AYGAZ', 'ENJSA']
-zayif : ['BINHO', 'EUREN', 'OBAMS', 'ECZYT', 'PAHOL', 'ZOREN', 'CWENE', 'ECILC', 'CANTE', 'PARSN', 'SASA', 'KARSN', 'EGEEN', 'BERA', 'VESTL', 'KATMR', 'SNGYO', 'BTCIM', 'HEKTS', 'KORDS']
-bugun eklenen: ['2026-12-18:zayif:SNGYO']
+saglam: ['AHGAZ', 'CCOLA', 'TUPRS', 'ENERY', 'ENTRA', 'TRGYO', 'MPARK', 'RYSAS', 'BIMAS', 'RGYAS', 'GARAN', 'BRSAN', 'ASELS', 'AYGAZ', 'THYAO', 'ENKAI', 'TAVHL', 'ALARK', 'GLYHO', 'ENJSA']
+zayif : ['BINHO', 'EUREN', 'PAHOL', 'OBAMS', 'CWENE', 'ZOREN', 'ECILC', 'ECZYT', 'CANTE', 'SASA', 'PARSN', 'BERA', 'KARSN', 'EGEEN', 'BRYAT', 'KATMR', 'SNGYO', 'BTCIM', 'KORDS', 'HEKTS']
+bugun eklenen: []
 takipte: 33 | haftalik sonuc: 60 | biten: 40
 taban: {"saglam": {"g5": {"n": 929, "dogru": 46, "ortFark": -0.0009}, "g20": {"n": 918, "dogru": 47, "ortFark": 0.0039}}, "zayif": {"g5": {"n": 772, "dogru": 59, "ortFark": -0.0028}, "g20": {"n": 765, "dogru": 60, "ortFark": -0.0129}}, "rastgele": {"g5": {"n": 18504, "onde": 45, "geride": 55}, "g20": {"n": 18201, "onde": 44, "geride": 56}}, "bant": {"n": 1685, "ic": 77}, "yillar": {"2022": {"saglam": 42, "zayif": 61}, "2023": {"saglam": 48, "zayif": 65}, "2024": {"saglam": 47, "zayif": 63}, "2025": {"saglam": 47, "zayif": 58}, "2026": {"saglam": 46, "zayif": 53}}, "donem": "2022-12-29 – 2026-12-18"}
 # Canlı kayıtlar (2026-11-27 sonrası)
