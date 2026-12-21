@@ -1,7 +1,7 @@
 radar: 2026-12-21 kapsam 101 | seans tamamlama: None
 saglam: ['AHGAZ', 'TUPRS', 'CCOLA', 'ENERY', 'TRGYO', 'BIMAS', 'ENTRA', 'MPARK', 'GLYHO', 'RGYAS', 'ENKAI', 'RYSAS', 'THYAO', 'ASELS', 'AYGAZ', 'BRSAN', 'ALARK', 'GARAN', 'ENJSA', 'TAVHL']
 zayif : ['BINHO', 'EUREN', 'PAHOL', 'OBAMS', 'CWENE', 'ZOREN', 'ECILC', 'ECZYT', 'CANTE', 'SASA', 'KARSN', 'EGEEN', 'PARSN', 'BERA', 'KATMR', 'HEKTS', 'VESTL', 'BTCIM', 'ODAS', 'SNGYO']
-bugun eklenen: ['2026-12-21:zayif:VESTL']
+bugun eklenen: []
 takipte: 33 | haftalik sonuc: 60 | biten: 40
 taban: {"saglam": {"g5": {"n": 930, "dogru": 46, "ortFark": -0.0008}, "g20": {"n": 919, "dogru": 47, "ortFark": 0.004}}, "zayif": {"g5": {"n": 772, "dogru": 59, "ortFark": -0.0028}, "g20": {"n": 765, "dogru": 60, "ortFark": -0.0129}}, "rastgele": {"g5": {"n": 18504, "onde": 45, "geride": 55}, "g20": {"n": 18201, "onde": 44, "geride": 56}}, "bant": {"n": 1686, "ic": 77}, "yillar": {"2022": {"saglam": 42, "zayif": 61}, "2023": {"saglam": 48, "zayif": 65}, "2024": {"saglam": 47, "zayif": 63}, "2025": {"saglam": 47, "zayif": 58}, "2026": {"saglam": 46, "zayif": 53}}, "donem": "2022-12-29 – 2026-12-21"}
 # Canlı kayıtlar (2026-11-27 sonrası)
