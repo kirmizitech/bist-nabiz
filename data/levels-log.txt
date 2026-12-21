@@ -100,6 +100,6 @@ OK   VAKBN     26.74  direnc 27.62,28.27,29.11  destek 26.73,25.94,24.96
 OK   VESTL     11.74  direnc 13.08,14.2,16.0  destek 11.14,10.54  
 OK   YKBNK     31.60  direnc 32.23,33.58,34.69  destek 31.27,30.57,29.34  MACD histogrami artiya dondu
 OK   ZOREN      1.15  direnc 1.7,2.67,2.78  destek 1.11,1.05  
-arsiv: 38 yeni sinyal satiri, 101 yeni fiyat satiri
+arsiv: 0 yeni sinyal satiri, 0 yeni fiyat satiri
 
 kapanis 2026-12-21 | 101 hisse | 38 ham sinyal | 38 teyitli | 0 basarisiz
