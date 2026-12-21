@@ -3,15 +3,15 @@ FENER: bolunme duzeltmesi uygulandi
 TUKAS: bolunme duzeltmesi uygulandi
 veri alinan: 101 / 101
 haftalik seri yazilan: 101
-endeks yazildi: 501 bar, 101 hisse icin goreli guc
-endeksten en guclu 5: TOASO +26.7, ENERY +18.9, DOHOL +18.3, BRSAN +16.6, AHGAZ +15.7
-endeksten en zayif 5: BINHO -22.2, ODAS -16.4, MAVI -15.3, ALBRK -12.3, ZOREN -12.2
-taban oranlari: 70 hucre, genel 10 gun ortanca -0.63, pozitif pay 46%
-  rsi30-45|ikisinin-altinda|normal|hacim<1: n=2453, 10g ortanca -0.84%, pozitif 44%
-  rsi55-70|ikisinin-ustunde|normal|hacim<1: n=1989, 10g ortanca -1.17%, pozitif 43%
-  rsi55-70|ikisinin-ustunde|normal|hacim1-2: n=1518, 10g ortanca +0.21%, pozitif 50%
-  rsi45-55|ikisinin-ustunde|normal|hacim<1: n=1349, 10g ortanca -0.57%, pozitif 47%
-  rsi30-45|ikisinin-altinda|genis|hacim<1: n=1037, 10g ortanca -1.33%, pozitif 42%
-desenler: 101 hisse, havuz 44490 hisse-gun, 38.3 sn
-  bugunku desen dagilimi: zayif dusus 38, dusen trend kanali 33, yatay sikisma 10, zayif yukselis 9, dipten donus 9, yukselen trend kanali 1, tepeden donus 1
-  simulasyon (20 gun): yon isabeti %59, bant kapsama %42, brier 0.234 (taban 0.243), IC 0.035
+endeks yazildi: 499 bar, 101 hisse icin goreli guc
+endeksten en guclu 5: TOASO +23.0, BRSAN +18.5, DOHOL +15.4, PGSUS +14.7, TTRAK +14.0
+endeksten en zayif 5: BINHO -18.7, ODAS -16.7, MAVI -16.0, VAKBN -13.7, CVKMD -13.2
+taban oranlari: 70 hucre, genel 10 gun ortanca -0.71, pozitif pay 46%
+  rsi30-45|ikisinin-altinda|normal|hacim<1: n=2459, 10g ortanca -0.97%, pozitif 43%
+  rsi55-70|ikisinin-ustunde|normal|hacim<1: n=1982, 10g ortanca -1.17%, pozitif 43%
+  rsi55-70|ikisinin-ustunde|normal|hacim1-2: n=1506, 10g ortanca +0.19%, pozitif 50%
+  rsi45-55|ikisinin-ustunde|normal|hacim<1: n=1333, 10g ortanca -0.65%, pozitif 46%
+  rsi30-45|ikisinin-altinda|genis|hacim<1: n=1027, 10g ortanca -1.52%, pozitif 41%
+desenler: 101 hisse, havuz 44294 hisse-gun, 38.4 sn
+  bugunku desen dagilimi: dusen trend kanali 32, zayif dusus 30, yatay sikisma 17, dipten donus 10, zayif yukselis 9, yukselen trend kanali 1, tepeden donus 1, hacimli dip kirilimi 1
+  simulasyon (20 gun): yon isabeti %57, bant kapsama %42, brier 0.238 (taban 0.244), IC 0.023
