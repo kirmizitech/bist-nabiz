@@ -13,6 +13,6 @@ taban oranlari: 70 hucre, genel 10 gun ortanca -0.74, pozitif pay 46%
   rsi55-70|ikisinin-ustunde|normal|hacim1-2: n=1506, 10g ortanca +0.19%, pozitif 50%
   rsi45-55|ikisinin-ustunde|normal|hacim<1: n=1334, 10g ortanca -0.64%, pozitif 46%
   rsi30-45|ikisinin-altinda|genis|hacim<1: n=1032, 10g ortanca -1.55%, pozitif 41%
-desenler: 101 hisse, havuz 44395 hisse-gun, 38.8 sn
+desenler: 101 hisse, havuz 44395 hisse-gun, 38.6 sn
   bugunku desen dagilimi: zayif dusus 28, dusen trend kanali 27, yatay sikisma 21, dipten donus 11, zayif yukselis 7, yukselen trend kanali 3, hacimli dip kirilimi 2, yatay 2
   simulasyon (20 gun): yon isabeti %56, bant kapsama %43, brier 0.24 (taban 0.245), IC 0.027
