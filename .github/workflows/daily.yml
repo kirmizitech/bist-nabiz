@@ -344,15 +344,24 @@ jobs:
 
 
           def back_adjust(s):
-              """Acik bolunme / bedelsiz duzeltmesi: tek gunde 0,45 - 2,20 araligi disina
-              cikan oran bulundugunda oncesindeki tum kapanislar o oranla carpilir."""
+              """Bolunme / bedelsiz duzeltmesi.
+
+              Esik: BIST'te gunluk fiyat limiti %10'dur, dolayisiyla kapanistan kapanisa
+              %20'yi asan bir kopus fiyat hareketi olamaz; kurumsal islemdir (bedelsiz,
+              bolunme, sermaye azaltimi). Bu yuzden esik 0,80 - 1,25.
+              Daha once 0,45 - 2,20 idi; o esik islemlerin buyuk kismini kaciriyordu ve
+              deponun diger yerlerindeki (radar_core.duzelt, firsat_core.duzelt,
+              levels.uzun_duzelt) 0,80 - 1,25 esigiyle CELISIYORDU: ayni hissenin gecmis
+              fiyatlari iki dosyada farkli olabiliyordu.
+              NOT: %10 ile %20 arasindaki kopuslar hicbir esige takilmaz; onlar
+              discontinuity() / suspect bayragiyla isaretlenir."""
               c = s["closes"]
               adj = False
               for i in range(len(c) - 2, -1, -1):
                   if c[i] <= 0:
                       continue
                   r = c[i + 1] / c[i]
-                  if r < 0.45 or r > 2.2:
+                  if r < 0.80 or r > 1.25:
                       for j in range(i + 1):
                           c[j] = round(c[j] * r, 4)
                       adj = True
@@ -657,3 +666,4 @@ jobs:
               sleep 5
             done
           fi
+
