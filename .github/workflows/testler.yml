@@ -1,0 +1,30 @@
+name: Testler
+
+# Hesap mantigi degistiginde sessizce bozulmasin diye. Hizlidir, ag erisimi yoktur.
+on:
+  push:
+    paths:
+      - "scripts/**"
+      - "tests/**"
+      - ".github/workflows/testler.yml"
+  pull_request:
+    paths:
+      - "scripts/**"
+      - "tests/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ortak hesap testleri
+        run: python3 tests/test_ortak.py
+      - name: Arsiv testleri
+        run: python3 tests/test_arsiv.py
+      - name: Scriptler derleniyor mu
+        run: python3 -m compileall -q scripts
