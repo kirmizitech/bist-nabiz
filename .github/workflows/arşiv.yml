@@ -1,0 +1,51 @@
+name: Fiyat arsivi
+
+# Ekle-only arsivi gunluk besler ve sagligini olcer.
+# levels.yml data/series'i yazdiktan SONRA calismali.
+on:
+  schedule:
+    - cron: "20 18 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      kur:
+        description: "Ilk yukleme (arsiv yoksa)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bist-arsiv
+
+jobs:
+  arsiv:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Arsivi guncelle
+        run: |
+          if [ "${{ inputs.kur }}" = "true" ]; then
+            python3 scripts/arsiv.py kur . | tee data/arsiv-log.txt
+          else
+            python3 scripts/arsiv.py ekle . | tee data/arsiv-log.txt
+          fi
+
+      - name: Uyarilari ozete yaz
+        if: always()
+        run: |
+          echo "### Fiyat arsivi" >> $GITHUB_STEP_SUMMARY
+          echo '```' >> $GITHUB_STEP_SUMMARY
+          cat data/arsiv-log.txt >> $GITHUB_STEP_SUMMARY
+          echo '```' >> $GITHUB_STEP_SUMMARY
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/fiyat.csv data/fiyat_revizyon.csv data/kurumsal_islem.csv \
+                  data/arsiv_saglik.json data/arsiv-log.txt
+          git diff --staged --quiet || git commit -m "arsiv: $(date -u +%Y-%m-%d)"
+          git push
