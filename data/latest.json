@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T21:02:10+00:00",
+ "generatedAt": "2026-12-22T22:10:33+00:00",
  "asof": "2026-12-22",
  "asofSpread": null,
  "universe": "BIST 100 + 1 ek isim",
@@ -1243,12 +1243,9 @@
    "sma200": 2.1195,
    "bars": 502,
    "source": "yahoo+15dk",
-   "adjusted": false,
-   "suspect": true,
-   "kopus": {
-    "tarih": "2025-04-14",
-    "degisim": -28.0
-   },
+   "adjusted": true,
+   "suspect": false,
+   "kopus": null,
    "ticker": "KATMR",
    "isBist30": false
   },
