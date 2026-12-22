@@ -82,15 +82,21 @@ jobs:
               raise RuntimeError(str(last))
 
           def back_adjust(bars):
-              """Bolunme / bedelsiz duzeltmesi: tek gunde makul olmayan oran kirilmasi
-              bulundugunda oncesindeki tum fiyatlar o oranla carpilarak seri birlestirilir."""
+              """Bolunme / bedelsiz duzeltmesi.
+
+              Esik: BIST'te gunluk fiyat limiti %10'dur, dolayisiyla kapanistan kapanisa
+              %20'yi asan bir kopus fiyat hareketi olamaz; kurumsal islemdir. Bu yuzden
+              esik 0,80 - 1,25 -- ayni dosyadaki uzun_duzelt() ve scripts/radar_core.py,
+              scripts/firsat_core.py icindeki duzelt() ile AYNI esik.
+              Daha once 0,45 - 2,20 idi ve bu celiski, ayni hissenin gecmis fiyatlarinin
+              iki dosyada farkli olmasina yol aciyordu."""
               adj = False
               for i in range(len(bars) - 2, -1, -1):
                   prev, cur = bars[i]["c"], bars[i + 1]["c"]
                   if prev <= 0:
                       continue
                   r = cur / prev
-                  if r < 0.45 or r > 2.2:
+                  if r < 0.80 or r > 1.25:
                       for j in range(i + 1):
                           bars[j]["c"] *= r
                           bars[j]["o"] *= r
@@ -862,3 +868,4 @@ jobs:
             git pull --rebase --autostash || true
             git push
           fi
+
