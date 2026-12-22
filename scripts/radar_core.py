@@ -344,6 +344,57 @@ def yorum_yaz(k, h, taban):
     return bas + " " + orta + son
 
 
+# ------------------------------------------------------------------ kanal olcumu
+
+KANAL_PENCERE = 252      # bir yillik regresyon kanali
+KANAL_SD = 2.0           # bant genisligi: +/- 2 standart sapma
+
+
+def kanal_olc(P, t, i, w=KANAL_PENCERE):
+    """Kaydin acildigi gune kadarki kapanislardan regresyon kanali.
+
+    log(fiyat) uzerinde en kucuk kareler; bant = dogru +/- KANAL_SD standart sapma.
+    konum: %0 alt bant, %100 ust bant (bandin disina tasmissa 0'in altina / 100'un
+    ustune cikabilir). egimYillik: kanalin kendi egimi, yillik yuzde.
+    Yalnizca ONE BAKMAYAN veriyle hesaplanir; olculemezse None doner.
+    """
+    c = P.C[t]
+    if i + 1 < w:
+        return None
+    seg = c[i - w + 1:i + 1]
+    if any(v is None or v <= 0 for v in seg):
+        return None
+    y = [math.log(v) for v in seg]
+    n = len(y)
+    mx = (n - 1) / 2.0
+    my = sum(y) / n
+    sxx = sum((j - mx) ** 2 for j in range(n))
+    sxy = sum((j - mx) * (y[j] - my) for j in range(n))
+    if sxx <= 0:
+        return None
+    b = sxy / sxx
+    a = my - b * mx
+    fit_son = a + b * (n - 1)
+    ss = sum((y[j] - (a + b * j)) ** 2 for j in range(n))
+    tot = sum((v - my) ** 2 for v in y)
+    if ss <= 0 or tot <= 0:
+        return None
+    sd = math.sqrt(ss / (n - 2))
+    if sd <= 0:
+        return None
+    ust = fit_son + KANAL_SD * sd
+    alt = fit_son - KANAL_SD * sd
+    return {
+        "pencere": n,
+        "konum": round((y[-1] - alt) / (ust - alt) * 100, 1),
+        "r2": round(1 - ss / tot, 3),
+        "egimYillik": round((math.exp(b * 252) - 1) * 100, 1),
+        "ust": round(math.exp(ust), 4),
+        "orta": round(math.exp(fit_son), 4),
+        "alt": round(math.exp(alt), 4),
+    }
+
+
 # ------------------------------------------------------------------ defter
 
 def kayit_yap(P, t, liste, i, p, kaynak):
@@ -356,6 +407,7 @@ def kayit_yap(P, t, liste, i, p, kaynak):
         "olcu": {a: (None if o[a][i] is None else round(o[a][i], 3)) for a, _, _, _ in OLCULER},
         "oyn": None if vol is None else round(vol * 100, 2),
         "bant5": None if vol is None else round(BANT_Z * vol * math.sqrt(5) * 100, 1),
+        "kanal": kanal_olc(P, t, i),
         "ongoru": ONGORU[liste],
     }
 
