@@ -1,17 +1,18 @@
 CVKMD: bolunme duzeltmesi uygulandi
 FENER: bolunme duzeltmesi uygulandi
+KATMR: bolunme duzeltmesi uygulandi
 TUKAS: bolunme duzeltmesi uygulandi
 veri alinan: 101 / 101
 haftalik seri yazilan: 101
-endeks yazildi: 499 bar, 101 hisse icin goreli guc
-endeksten en guclu 5: TOASO +23.0, BRSAN +18.5, DOHOL +15.4, PGSUS +14.7, TTRAK +14.0
-endeksten en zayif 5: BINHO -18.7, ODAS -16.7, MAVI -16.0, VAKBN -13.7, CVKMD -13.2
-taban oranlari: 70 hucre, genel 10 gun ortanca -0.71, pozitif pay 46%
-  rsi30-45|ikisinin-altinda|normal|hacim<1: n=2459, 10g ortanca -0.97%, pozitif 43%
+endeks yazildi: 500 bar, 101 hisse icin goreli guc
+endeksten en guclu 5: TOASO +23.8, DOHOL +18.8, BRSAN +18.2, ASELS +14.9, ENERY +14.7
+endeksten en zayif 5: BINHO -19.2, ODAS -17.7, EGGUB -16.9, MAVI -16.7, VAKBN -13.7
+taban oranlari: 70 hucre, genel 10 gun ortanca -0.74, pozitif pay 46%
+  rsi30-45|ikisinin-altinda|normal|hacim<1: n=2495, 10g ortanca -1.08%, pozitif 43%
   rsi55-70|ikisinin-ustunde|normal|hacim<1: n=1982, 10g ortanca -1.17%, pozitif 43%
   rsi55-70|ikisinin-ustunde|normal|hacim1-2: n=1506, 10g ortanca +0.19%, pozitif 50%
-  rsi45-55|ikisinin-ustunde|normal|hacim<1: n=1333, 10g ortanca -0.65%, pozitif 46%
-  rsi30-45|ikisinin-altinda|genis|hacim<1: n=1027, 10g ortanca -1.52%, pozitif 41%
-desenler: 101 hisse, havuz 44294 hisse-gun, 38.4 sn
-  bugunku desen dagilimi: dusen trend kanali 32, zayif dusus 30, yatay sikisma 17, dipten donus 10, zayif yukselis 9, yukselen trend kanali 1, tepeden donus 1, hacimli dip kirilimi 1
-  simulasyon (20 gun): yon isabeti %57, bant kapsama %42, brier 0.238 (taban 0.244), IC 0.023
+  rsi45-55|ikisinin-ustunde|normal|hacim<1: n=1334, 10g ortanca -0.64%, pozitif 46%
+  rsi30-45|ikisinin-altinda|genis|hacim<1: n=1032, 10g ortanca -1.55%, pozitif 41%
+desenler: 101 hisse, havuz 44395 hisse-gun, 38.8 sn
+  bugunku desen dagilimi: zayif dusus 28, dusen trend kanali 27, yatay sikisma 21, dipten donus 11, zayif yukselis 7, yukselen trend kanali 3, hacimli dip kirilimi 2, yatay 2
+  simulasyon (20 gun): yon isabeti %56, bant kapsama %43, brier 0.24 (taban 0.245), IC 0.027
