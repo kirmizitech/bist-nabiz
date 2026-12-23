@@ -1,5 +1,5 @@
 hisse sayisi: 101
-OK   AEFES     14.22  direnc 14.75,15.09,15.87  destek 14.1,13.68,13.38  20 gunluk kanalin altina indi; MACD histogrami eksiye dondu; hacim 20 gun ortalamasinin 2.5 kati
+OK   AEFES     14.22  direnc 14.75,15.09,15.87  destek 14.1,13.68,13.38  20 gunluk kanalin altina indi; MACD histogrami eksiye dondu
 OK   AGHOL     22.70  direnc 24.7,26.56,27.05  destek 22.64  
 OK   AHGAZ     48.00  direnc 49.06  destek 44.6,41.57,40.66  MACD histogrami artiya dondu
 OK   AKBNK     57.65  direnc 60.7,63.95,67.45  destek 56.72,55.0,53.05  
@@ -27,7 +27,7 @@ OK   CCOLA     75.80  direnc 76.5,80.4,82.02  destek 75.34,73.3,71.42
 OK   CIMSA     39.90  direnc 41.7,43.59,44.82  destek 39.42,37.74,36.76  
 OK   CVKMD      9.44  direnc 12.11,12.93,13.33  destek 6.28,5.05,4.86  20 gunluk kanalin altina indi; hacim 20 gun ortalamasinin 3.2 kati
 OK   CWENE     14.22  direnc 14.8,16.46,17.49  destek 13.93,12.69,12.34  
-OK   DOAS      97.70  direnc 110.8,117.1,149.2  destek -  20 gunluk kanalin altina indi; MACD histogrami eksiye dondu
+OK   DOAS      97.70  direnc 110.8,117.1,149.2  destek -  20 gunluk kanalin altina indi; MACD histogrami eksiye dondu; hacim 20 gun ortalamasinin 3.0 kati
 OK   DOHOL     17.96  direnc 18.27,18.61,19.0  destek 17.4,16.85,16.43  hacim 20 gun ortalamasinin 2.1 kati
 OK   ECILC     39.86  direnc 45.71,46.86,48.19  destek 37.92  20 gunluk kanalin altina indi
 OK   ECZYT    125.20  direnc 147.2,165.4,185.0  destek -  20 gunluk kanalin altina indi
