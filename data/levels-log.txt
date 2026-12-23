@@ -14,7 +14,7 @@ OK   ANHYT     80.25  direnc 83.1,89.8,92.8  destek 79.5,75.32,72.2
 OK   ANSGR     21.00  direnc 21.44,21.87,22.4  destek 20.82,20.28,19.88  
 OK   ARCLK     55.20  direnc 65.8,71.8,94.5  destek -  
 OK   ASELS    359.00  direnc 360.25,385.12,391.25  destek 355.0,344.25,333.0  
-OK   ASTOR    125.90  direnc 130.6,168.5,171.4  destek 115.15,108.6,103.8  20 gunluk kanalin altina indi; hacim 20 gun ortalamasinin 3.3 kati
+OK   ASTOR    125.90  direnc 130.6,168.5,171.4  destek 115.15,108.6,103.8  20 gunluk kanalin altina indi; hacim 20 gun ortalamasinin 5.2 kati
 OK   AYGAZ    235.70  direnc 239.8,251.75,257.5  destek 235.25,227.0,221.9  
 OK   BERA       9.06  direnc 9.9,10.84,13.3  destek 9.01,8.75  
 OK   BIMAS    390.25  direnc 397.0,406.12,414.5  destek 376.5,370.0,358.56  
