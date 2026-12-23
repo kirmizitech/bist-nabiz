@@ -4,15 +4,15 @@ KATMR: bolunme duzeltmesi uygulandi
 TUKAS: bolunme duzeltmesi uygulandi
 veri alinan: 101 / 101
 haftalik seri yazilan: 101
-endeks yazildi: 500 bar, 101 hisse icin goreli guc
-endeksten en guclu 5: TOASO +23.8, DOHOL +18.8, BRSAN +18.2, ASELS +14.9, ENERY +14.7
-endeksten en zayif 5: BINHO -19.2, ODAS -17.7, EGGUB -16.9, MAVI -16.7, VAKBN -13.7
-taban oranlari: 70 hucre, genel 10 gun ortanca -0.74, pozitif pay 46%
-  rsi30-45|ikisinin-altinda|normal|hacim<1: n=2495, 10g ortanca -1.08%, pozitif 43%
+endeks yazildi: 501 bar, 101 hisse icin goreli guc
+endeksten en guclu 5: TOASO +22.7, DOHOL +21.9, AHGAZ +20.9, ENERY +20.7, ASELS +17.9
+endeksten en zayif 5: BINHO -18.9, ODAS -18.5, EGGUB -18.4, MAVI -15.8, VAKBN -14.0
+taban oranlari: 70 hucre, genel 10 gun ortanca -0.77, pozitif pay 46%
+  rsi30-45|ikisinin-altinda|normal|hacim<1: n=2544, 10g ortanca -1.15%, pozitif 42%
   rsi55-70|ikisinin-ustunde|normal|hacim<1: n=1982, 10g ortanca -1.17%, pozitif 43%
-  rsi55-70|ikisinin-ustunde|normal|hacim1-2: n=1506, 10g ortanca +0.19%, pozitif 50%
+  rsi55-70|ikisinin-ustunde|normal|hacim1-2: n=1507, 10g ortanca +0.17%, pozitif 50%
   rsi45-55|ikisinin-ustunde|normal|hacim<1: n=1334, 10g ortanca -0.64%, pozitif 46%
-  rsi30-45|ikisinin-altinda|genis|hacim<1: n=1032, 10g ortanca -1.55%, pozitif 41%
-desenler: 101 hisse, havuz 44395 hisse-gun, 38.6 sn
-  bugunku desen dagilimi: zayif dusus 28, dusen trend kanali 27, yatay sikisma 21, dipten donus 11, zayif yukselis 7, yukselen trend kanali 3, hacimli dip kirilimi 2, yatay 2
-  simulasyon (20 gun): yon isabeti %56, bant kapsama %43, brier 0.24 (taban 0.245), IC 0.027
+  rsi30-45|ikisinin-altinda|genis|hacim<1: n=1037, 10g ortanca -1.59%, pozitif 41%
+desenler: 101 hisse, havuz 44496 hisse-gun, 55.5 sn
+  bugunku desen dagilimi: zayif dusus 34, dusen trend kanali 28, yatay sikisma 16, dipten donus 9, zayif yukselis 5, yukselen trend kanali 4, hacimli dip kirilimi 3, yatay 2
+  simulasyon (20 gun): yon isabeti %55, bant kapsama %44, brier 0.243 (taban 0.245), IC 0.029
