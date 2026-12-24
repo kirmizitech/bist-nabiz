@@ -5,14 +5,14 @@ TUKAS: bolunme duzeltmesi uygulandi
 veri alinan: 101 / 101
 haftalik seri yazilan: 101
 endeks yazildi: 501 bar, 101 hisse icin goreli guc
-endeksten en guclu 5: TOASO +22.7, DOHOL +21.9, AHGAZ +20.9, ENERY +20.7, ASELS +17.9
-endeksten en zayif 5: BINHO -18.9, ODAS -18.5, EGGUB -18.4, MAVI -15.8, VAKBN -14.0
+endeksten en guclu 5: TOASO +23.6, DOHOL +23.4, ENERY +21.7, AHGAZ +21.0, ASELS +17.5
+endeksten en zayif 5: EGGUB -23.5, BINHO -19.4, ODAS -17.4, MAVI -16.0, CWENE -15.7
 taban oranlari: 70 hucre, genel 10 gun ortanca -0.77, pozitif pay 46%
-  rsi30-45|ikisinin-altinda|normal|hacim<1: n=2544, 10g ortanca -1.15%, pozitif 42%
-  rsi55-70|ikisinin-ustunde|normal|hacim<1: n=1982, 10g ortanca -1.17%, pozitif 43%
-  rsi55-70|ikisinin-ustunde|normal|hacim1-2: n=1507, 10g ortanca +0.17%, pozitif 50%
-  rsi45-55|ikisinin-ustunde|normal|hacim<1: n=1334, 10g ortanca -0.64%, pozitif 46%
-  rsi30-45|ikisinin-altinda|genis|hacim<1: n=1037, 10g ortanca -1.59%, pozitif 41%
-desenler: 101 hisse, havuz 44496 hisse-gun, 55.5 sn
-  bugunku desen dagilimi: zayif dusus 34, dusen trend kanali 28, yatay sikisma 16, dipten donus 9, zayif yukselis 5, yukselen trend kanali 4, hacimli dip kirilimi 3, yatay 2
-  simulasyon (20 gun): yon isabeti %55, bant kapsama %44, brier 0.243 (taban 0.245), IC 0.029
+  rsi30-45|ikisinin-altinda|normal|hacim<1: n=2578, 10g ortanca -1.15%, pozitif 42%
+  rsi55-70|ikisinin-ustunde|normal|hacim<1: n=1978, 10g ortanca -1.18%, pozitif 43%
+  rsi55-70|ikisinin-ustunde|normal|hacim1-2: n=1500, 10g ortanca +0.21%, pozitif 50%
+  rsi45-55|ikisinin-ustunde|normal|hacim<1: n=1332, 10g ortanca -0.64%, pozitif 46%
+  rsi30-45|ikisinin-altinda|genis|hacim<1: n=1043, 10g ortanca -1.56%, pozitif 41%
+desenler: 101 hisse, havuz 44498 hisse-gun, 51.9 sn
+  bugunku desen dagilimi: zayif dusus 37, dusen trend kanali 34, yatay sikisma 12, dipten donus 7, yukselen trend kanali 5, zayif yukselis 4, tepeden donus 1, yatay 1
+  simulasyon (20 gun): yon isabeti %55, bant kapsama %45, brier 0.246 (taban 0.246), IC 0.048
