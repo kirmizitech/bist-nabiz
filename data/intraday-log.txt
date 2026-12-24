@@ -1,4 +1,4 @@
 seans ici veri alinan: 101 / 101
-intraday.json yazildi: 2026-12-23 23:26, ortanca gun -0.4%, kapsam 101
-en cok artan: ISCTR +8.73%, BTCIM +6.76%, CVKMD +6.46%, TSKB +4.70%, GLYHO +4.09%
-en cok dusen: VESTL -5.82%, ASTOR -4.19%, CIMSA -3.81%, TKFEN -3.56%, OYAKC -3.47%
+intraday.json yazildi: 2026-12-24 17:37, ortanca gun 1.05%, kapsam 101
+en cok artan: ECILC +9.97%, CVKMD +9.55%, ECZYT +9.55%, TKFEN +7.61%, ISCTR +6.06%
+en cok dusen: KRDMD -2.38%, PGSUS -2.02%, CIMSA -1.56%, OYAKC -1.10%, TTRAK -0.79%
