@@ -1,4 +1,4 @@
 seans ici veri alinan: 101 / 101
-intraday.json yazildi: 2026-12-25 17:30, ortanca gun 0.0%, kapsam 101
-en cok artan: KCAER +9.91%, ECILC +7.50%, ALTNY +6.45%, ECZYT +4.90%, GLRMK +4.71%
-en cok dusen: GWIND -4.88%, KRDMD -3.65%, DOAS -2.61%, ASTOR -2.16%, TKFEN -1.83%
+intraday.json yazildi: 2026-12-25 23:02, ortanca gun -0.25%, kapsam 101
+en cok artan: KCAER +9.91%, ECILC +6.60%, ALTNY +4.84%, ISCTR +4.78%, ECZYT +4.75%
+en cok dusen: GWIND -5.11%, KRDMD -3.83%, DOAS -2.92%, TKFEN -2.77%, BTCIM -1.87%
