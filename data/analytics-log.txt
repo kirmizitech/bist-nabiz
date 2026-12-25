@@ -5,14 +5,14 @@ TUKAS: bolunme duzeltmesi uygulandi
 veri alinan: 101 / 101
 haftalik seri yazilan: 101
 endeks yazildi: 501 bar, 101 hisse icin goreli guc
-endeksten en guclu 5: TOASO +23.6, DOHOL +23.4, ENERY +21.7, AHGAZ +21.0, ASELS +17.5
-endeksten en zayif 5: EGGUB -23.5, BINHO -19.4, ODAS -17.4, MAVI -16.0, CWENE -15.7
+endeksten en guclu 5: TOASO +26.6, DOHOL +25.0, ENERY +21.5, AHGAZ +18.6, ASELS +18.1
+endeksten en zayif 5: EGGUB -20.4, MAVI -18.8, CWENE -17.1, ODAS -16.6, BINHO -15.1
 taban oranlari: 70 hucre, genel 10 gun ortanca -0.77, pozitif pay 46%
-  rsi30-45|ikisinin-altinda|normal|hacim<1: n=2578, 10g ortanca -1.15%, pozitif 42%
-  rsi55-70|ikisinin-ustunde|normal|hacim<1: n=1978, 10g ortanca -1.18%, pozitif 43%
-  rsi55-70|ikisinin-ustunde|normal|hacim1-2: n=1500, 10g ortanca +0.21%, pozitif 50%
-  rsi45-55|ikisinin-ustunde|normal|hacim<1: n=1332, 10g ortanca -0.64%, pozitif 46%
-  rsi30-45|ikisinin-altinda|genis|hacim<1: n=1043, 10g ortanca -1.56%, pozitif 41%
-desenler: 101 hisse, havuz 44498 hisse-gun, 51.9 sn
-  bugunku desen dagilimi: zayif dusus 37, dusen trend kanali 34, yatay sikisma 12, dipten donus 7, yukselen trend kanali 5, zayif yukselis 4, tepeden donus 1, yatay 1
-  simulasyon (20 gun): yon isabeti %55, bant kapsama %45, brier 0.246 (taban 0.246), IC 0.048
+  rsi30-45|ikisinin-altinda|normal|hacim<1: n=2612, 10g ortanca -1.16%, pozitif 42%
+  rsi55-70|ikisinin-ustunde|normal|hacim<1: n=1968, 10g ortanca -1.16%, pozitif 43%
+  rsi55-70|ikisinin-ustunde|normal|hacim1-2: n=1496, 10g ortanca +0.25%, pozitif 50%
+  rsi45-55|ikisinin-ustunde|normal|hacim<1: n=1330, 10g ortanca -0.64%, pozitif 46%
+  rsi30-45|ikisinin-altinda|genis|hacim<1: n=1050, 10g ortanca -1.55%, pozitif 41%
+desenler: 101 hisse, havuz 44500 hisse-gun, 38.7 sn
+  bugunku desen dagilimi: dusen trend kanali 36, zayif dusus 34, yatay sikisma 9, dipten donus 8, zayif yukselis 6, yukselen trend kanali 4, yatay 3, tepeden donus 1
+  simulasyon (20 gun): yon isabeti %55, bant kapsama %48, brier 0.247 (taban 0.247), IC 0.068
