@@ -1,123 +1,123 @@
 {
- "guncelleme": "2026-12-24T23:02:47+00:00",
- "toplamSatir": 121917,
+ "guncelleme": "2026-12-25T23:02:13+00:00",
+ "toplamSatir": 122018,
  "kapsam": 128,
- "enYeniTarih": "2026-12-24",
- "ozetSha": "9cb8e9a96f965908",
+ "enYeniTarih": "2026-12-25",
+ "ozetSha": "67e5d0a065820dcb",
  "uyarilar": [
-  "BALSU son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "BSOKE son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "DAPGM son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "DSTKF son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "EFOR son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "ESEN son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "EUPWR son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "GENIL son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "GESAN son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "GRTHO son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "GSRAY son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "IEYHO son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "IZENR son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "KLRHO son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "KTLEV son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "KUYAS son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "MAGEN son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "MIATK son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "ODINE son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "PASEU son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "PATEK son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "PSGYO son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "QUAGR son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "RALYH son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "REEDR son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "SARKY son 2026-11-10 tarihinde kalmis (44 gun geride)",
-  "SKBNK son 2026-11-10 tarihinde kalmis (44 gun geride)"
+  "BALSU son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "BSOKE son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "DAPGM son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "DSTKF son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "EFOR son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "ESEN son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "EUPWR son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "GENIL son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "GESAN son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "GRTHO son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "GSRAY son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "IEYHO son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "IZENR son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "KLRHO son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "KTLEV son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "KUYAS son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "MAGEN son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "MIATK son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "ODINE son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "PASEU son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "PATEK son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "PSGYO son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "QUAGR son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "RALYH son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "REEDR son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "SARKY son 2026-11-10 tarihinde kalmis (45 gun geride)",
+  "SKBNK son 2026-11-10 tarihinde kalmis (45 gun geride)"
  ],
  "hisseler": {
   "AEFES": {
-   "satir": 1258,
+   "satir": 1259,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "AGHOL": {
-   "satir": 1258,
+   "satir": 1259,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "AHGAZ": {
-   "satir": 1000,
+   "satir": 1001,
    "ilk": "2022-12-26",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "AKBNK": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "AKCNS": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "AKFYE": {
-   "satir": 947,
+   "satir": 948,
    "ilk": "2023-03-16",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "AKSA": {
-   "satir": 1258,
+   "satir": 1259,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "AKSEN": {
-   "satir": 1257,
-   "ilk": "2021-12-20",
-   "son": "2026-12-24"
-  },
-  "ALARK": {
-   "satir": 1257,
-   "ilk": "2021-12-20",
-   "son": "2026-12-24"
-  },
-  "ALBRK": {
-   "satir": 1257,
-   "ilk": "2021-12-20",
-   "son": "2026-12-24"
-  },
-  "ALTNY": {
-   "satir": 655,
-   "ilk": "2024-05-16",
-   "son": "2026-12-24"
-  },
-  "ANHYT": {
-   "satir": 1257,
-   "ilk": "2021-12-20",
-   "son": "2026-12-24"
-  },
-  "ANSGR": {
    "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
+  },
+  "ALARK": {
+   "satir": 1258,
+   "ilk": "2021-12-20",
+   "son": "2026-12-25"
+  },
+  "ALBRK": {
+   "satir": 1258,
+   "ilk": "2021-12-20",
+   "son": "2026-12-25"
+  },
+  "ALTNY": {
+   "satir": 656,
+   "ilk": "2024-05-16",
+   "son": "2026-12-25"
+  },
+  "ANHYT": {
+   "satir": 1258,
+   "ilk": "2021-12-20",
+   "son": "2026-12-25"
+  },
+  "ANSGR": {
+   "satir": 1259,
+   "ilk": "2021-12-20",
+   "son": "2026-12-25"
   },
   "ARCLK": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "ASELS": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "ASTOR": {
-   "satir": 983,
+   "satir": 984,
    "ilk": "2023-01-18",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "AYGAZ": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "BALSU": {
    "satir": 130,
@@ -125,29 +125,29 @@
    "son": "2026-11-10"
   },
   "BERA": {
-   "satir": 1257,
-   "ilk": "2021-12-20",
-   "son": "2026-12-24"
-  },
-  "BIMAS": {
    "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
+  },
+  "BIMAS": {
+   "satir": 1259,
+   "ilk": "2021-12-20",
+   "son": "2026-12-25"
   },
   "BINHO": {
-   "satir": 690,
+   "satir": 691,
    "ilk": "2024-03-21",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "BRSAN": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "BRYAT": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "BSOKE": {
    "satir": 130,
@@ -155,34 +155,34 @@
    "son": "2026-11-10"
   },
   "BTCIM": {
-   "satir": 1258,
+   "satir": 1259,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "CANTE": {
-   "satir": 1258,
+   "satir": 1259,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "CCOLA": {
-   "satir": 1258,
+   "satir": 1259,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "CIMSA": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "CVKMD": {
-   "satir": 927,
+   "satir": 928,
    "ilk": "2023-04-13",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "CWENE": {
-   "satir": 910,
+   "satir": 911,
    "ilk": "2023-05-10",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "DAPGM": {
    "satir": 130,
@@ -190,14 +190,14 @@
    "son": "2026-11-10"
   },
   "DOAS": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "DOHOL": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "DSTKF": {
    "satir": 130,
@@ -205,14 +205,14 @@
    "son": "2026-11-10"
   },
   "ECILC": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "ECZYT": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "EFOR": {
    "satir": 130,
@@ -220,44 +220,44 @@
    "son": "2026-11-10"
   },
   "EGEEN": {
-   "satir": 1257,
-   "ilk": "2021-12-20",
-   "son": "2026-12-24"
-  },
-  "EGGUB": {
-   "satir": 1257,
-   "ilk": "2021-12-20",
-   "son": "2026-12-24"
-  },
-  "EKGYO": {
-   "satir": 1257,
-   "ilk": "2021-12-20",
-   "son": "2026-12-24"
-  },
-  "ENERY": {
-   "satir": 839,
-   "ilk": "2023-08-23",
-   "son": "2026-12-24"
-  },
-  "ENJSA": {
-   "satir": 1257,
-   "ilk": "2021-12-20",
-   "son": "2026-12-24"
-  },
-  "ENKAI": {
-   "satir": 1257,
-   "ilk": "2021-12-20",
-   "son": "2026-12-24"
-  },
-  "ENTRA": {
-   "satir": 680,
-   "ilk": "2024-04-04",
-   "son": "2026-12-24"
-  },
-  "EREGL": {
    "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
+  },
+  "EGGUB": {
+   "satir": 1258,
+   "ilk": "2021-12-20",
+   "son": "2026-12-25"
+  },
+  "EKGYO": {
+   "satir": 1258,
+   "ilk": "2021-12-20",
+   "son": "2026-12-25"
+  },
+  "ENERY": {
+   "satir": 840,
+   "ilk": "2023-08-23",
+   "son": "2026-12-25"
+  },
+  "ENJSA": {
+   "satir": 1258,
+   "ilk": "2021-12-20",
+   "son": "2026-12-25"
+  },
+  "ENKAI": {
+   "satir": 1258,
+   "ilk": "2021-12-20",
+   "son": "2026-12-25"
+  },
+  "ENTRA": {
+   "satir": 681,
+   "ilk": "2024-04-04",
+   "son": "2026-12-25"
+  },
+  "EREGL": {
+   "satir": 1259,
+   "ilk": "2021-12-20",
+   "son": "2026-12-25"
   },
   "ESEN": {
    "satir": 130,
@@ -270,24 +270,24 @@
    "son": "2026-11-10"
   },
   "EUREN": {
-   "satir": 1140,
+   "satir": 1141,
    "ilk": "2022-06-08",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "FENER": {
-   "satir": 1257,
-   "ilk": "2021-12-20",
-   "son": "2026-12-24"
-  },
-  "FROTO": {
    "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
+  },
+  "FROTO": {
+   "satir": 1259,
+   "ilk": "2021-12-20",
+   "son": "2026-12-25"
   },
   "GARAN": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "GENIL": {
    "satir": 130,
@@ -300,19 +300,19 @@
    "son": "2026-11-10"
   },
   "GLRMK": {
-   "satir": 486,
+   "satir": 487,
    "ilk": "2025-01-17",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "GLYHO": {
-   "satir": 1258,
+   "satir": 1259,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "GRSEL": {
-   "satir": 1201,
+   "satir": 1202,
    "ilk": "2022-03-09",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "GRTHO": {
    "satir": 130,
@@ -325,24 +325,24 @@
    "son": "2026-11-10"
   },
   "GUBRF": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "GWIND": {
-   "satir": 1256,
+   "satir": 1257,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "HALKB": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "HEKTS": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "IEYHO": {
    "satir": 130,
@@ -350,19 +350,19 @@
    "son": "2026-11-10"
   },
   "ISCTR": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "ISDMR": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "ISMEN": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "IZENR": {
    "satir": 130,
@@ -370,24 +370,24 @@
    "son": "2026-11-10"
   },
   "KARSN": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "KATMR": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "KCAER": {
-   "satir": 1124,
+   "satir": 1125,
    "ilk": "2022-06-30",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "KCHOL": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "KLRHO": {
    "satir": 130,
@@ -395,14 +395,14 @@
    "son": "2026-11-10"
   },
   "KORDS": {
-   "satir": 1258,
+   "satir": 1259,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "KRDMD": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "KTLEV": {
    "satir": 130,
@@ -415,9 +415,9 @@
    "son": "2026-11-10"
   },
   "LMKDC": {
-   "satir": 709,
+   "satir": 710,
    "ilk": "2024-02-22",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "MAGEN": {
    "satir": 130,
@@ -425,14 +425,14 @@
    "son": "2026-11-10"
   },
   "MAVI": {
-   "satir": 1258,
+   "satir": 1259,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "MGROS": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "MIATK": {
    "satir": 130,
@@ -440,19 +440,19 @@
    "son": "2026-11-10"
   },
   "MPARK": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "OBAMS": {
-   "satir": 704,
+   "satir": 705,
    "ilk": "2024-03-01",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "ODAS": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "ODINE": {
    "satir": 130,
@@ -460,24 +460,24 @@
    "son": "2026-11-10"
   },
   "OTKAR": {
-   "satir": 1255,
+   "satir": 1256,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "OYAKC": {
-   "satir": 1258,
+   "satir": 1259,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "PAHOL": {
-   "satir": 275,
+   "satir": 276,
    "ilk": "2025-11-21",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "PARSN": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "PASEU": {
    "satir": 130,
@@ -490,14 +490,14 @@
    "son": "2026-11-10"
   },
   "PETKM": {
-   "satir": 1257,
-   "ilk": "2021-12-20",
-   "son": "2026-12-24"
-  },
-  "PGSUS": {
    "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
+  },
+  "PGSUS": {
+   "satir": 1259,
+   "ilk": "2021-12-20",
+   "son": "2026-12-25"
   },
   "PSGYO": {
    "satir": 130,
@@ -520,19 +520,19 @@
    "son": "2026-11-10"
   },
   "RGYAS": {
-   "satir": 665,
+   "satir": 666,
    "ilk": "2024-05-02",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "RYSAS": {
-   "satir": 1258,
+   "satir": 1259,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "SAHOL": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "SARKY": {
    "satir": 130,
@@ -540,14 +540,14 @@
    "son": "2026-11-10"
   },
   "SASA": {
-   "satir": 1258,
+   "satir": 1259,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "SISE": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "SKBNK": {
    "satir": 130,
@@ -555,124 +555,124 @@
    "son": "2026-11-10"
   },
   "SNGYO": {
-   "satir": 1258,
+   "satir": 1259,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "SOKM": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "TABGD": {
-   "satir": 793,
+   "satir": 794,
    "ilk": "2023-10-26",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "TAVHL": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "TCELL": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "TCKRC": {
-   "satir": 587,
+   "satir": 588,
    "ilk": "2024-08-26",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "THYAO": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "TKFEN": {
-   "satir": 1258,
+   "satir": 1259,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "TOASO": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "TRALT": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "TRENJ": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "TRGYO": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "TRMET": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "TSKB": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "TTKOM": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "TTRAK": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "TUKAS": {
-   "satir": 1258,
+   "satir": 1259,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "TUPRS": {
-   "satir": 1257,
-   "ilk": "2021-12-20",
-   "son": "2026-12-24"
-  },
-  "TURSG": {
    "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
+  },
+  "TURSG": {
+   "satir": 1259,
+   "ilk": "2021-12-20",
+   "son": "2026-12-25"
   },
   "ULKER": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "VAKBN": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "VESTL": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "YKBNK": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "ZOREN": {
-   "satir": 1257,
+   "satir": 1258,
    "ilk": "2021-12-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   }
  }
 }
