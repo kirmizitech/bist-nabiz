@@ -106,4 +106,4 @@ Tamam: 101 hisse, 0 hata, as-of 2026-12-25 | RSI hazir 101, MACD hazir 101
 Kisa: GLYHO, AHGAZ, ENERY, HALKB, ECILC
 Orta: ENERY, TOASO, DOHOL, PGSUS, ISCTR
 Uzun: TKFEN, AHGAZ, TUPRS, ENERY, BIMAS
-Pano yazildi: docs/index.html (47781 bayt)
+Pano yazildi: docs/index.html (47272 bayt)
